@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Merqa · Boletas, inventario e impuestos para tu negocio</title>
+<meta name="description" content="Emite boletas desde WhatsApp, lleva tu inventario al día y ten listo el reporte para tu contador. Funciona con Mifact.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --teal:#0B7285; --teal-dark:#08596A; --tint:#E6F3F5; --soft:#F4FAFB; --line:#E4E4E9;
+          --ink:#111113; --muted:#52525A; --muted2:#66666E; --bg:#FFFFFF; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter, system-ui, sans-serif; line-height:1.5; }
+  a { color:var(--teal); } a:hover { color:var(--teal-dark); }
+  .wrap { max-width:1160px; margin:0 auto; padding:0 20px; }
+  header { border-bottom:1px solid var(--line); background:#fff; }
+  .bar { height:64px; display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  .logo { display:flex; align-items:center; gap:10px; font-weight:700; font-size:20px; color:var(--ink); text-decoration:none; }
+  .mark { width:34px; height:34px; border-radius:8px; background:var(--teal); display:grid; place-items:center; }
+  nav { display:flex; gap:20px; align-items:center; font-size:15px; }
+  nav a.link { color:#3D3D44; text-decoration:none; }
+  .btn { display:inline-flex; align-items:center; justify-content:center; height:48px; padding:0 22px; border-radius:8px;
+         font-weight:600; font-size:16px; text-decoration:none; border:0; cursor:pointer; font-family:inherit; }
+  .btn.primary { background:var(--teal); color:#fff; } .btn.primary:hover { background:var(--teal-dark); color:#fff; }
+  .btn.ghost { border:1px solid #CFCFD6; color:var(--ink); background:#fff; }
+  .btn.small { height:40px; padding:0 16px; font-size:15px; }
+  .hero { background:var(--tint); }
+  .hero .wrap { display:flex; flex-wrap:wrap; gap:48px; align-items:center; padding-top:56px; padding-bottom:56px; }
+  .hero-text { flex:1 1 440px; min-width:0; display:flex; flex-direction:column; gap:20px; }
+  .pill { align-self:flex-start; font-size:13px; font-weight:600; color:#3D3D44; background:#fff; border-radius:999px; padding:6px 12px; }
+  h1 { margin:0; font-size:clamp(34px, 5vw, 50px); line-height:1.06; letter-spacing:-0.02em; }
+  .lead { margin:0; font-size:18px; color:#3D3D44; }
+  .ctas { display:flex; flex-wrap:wrap; gap:12px; }
+  .phone { flex:0 0 300px; width:300px; height:600px; border-radius:40px; background:#111113; padding:12px;
+           box-shadow:0 24px 48px rgba(11,114,133,.22); margin:0 auto; }
+  .screen { width:100%; height:100%; border-radius:30px; background:#EFF5F2; overflow:hidden; display:flex; flex-direction:column; font-size:12.5px; line-height:1.4; }
+  .chat-top { background:var(--teal); color:#fff; padding:22px 14px 12px; display:flex; align-items:center; gap:10px; }
+  .chat { flex:1; padding:12px 10px; display:flex; flex-direction:column; gap:8px; }
+  .msg { background:#fff; border-radius:10px; padding:8px 10px; max-width:220px; align-self:flex-start; }
+  .msg.me { background:#D3EEF2; align-self:flex-end; }
+  .yape { align-self:flex-end; width:150px; background:#fff; border-radius:10px; padding:6px; }
+  .yape div { height:70px; border-radius:6px; background:#E9E3F3; display:flex; flex-direction:column; align-items:center; justify-content:center; }
+  section.band { padding:56px 0; }
+  h2 { margin:0 0 20px; font-size:clamp(24px, 3.4vw, 30px); letter-spacing:-0.01em; }
+  .grid4 { display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:16px; }
+  .card { background:var(--soft); border:1px solid #D5EAEE; border-radius:12px; padding:22px; display:flex; flex-direction:column; gap:10px; }
+  .card h3 { margin:0; font-size:17px; } .card p { margin:0; font-size:14px; color:var(--muted); }
+  .icon { width:40px; height:40px; border-radius:8px; background:var(--teal); display:grid; place-items:center; }
+  .steps { display:flex; flex-wrap:wrap; gap:40px; align-items:flex-start; }
+  ol.how { flex:1 1 420px; margin:0; padding:0; list-style:none; display:flex; flex-direction:column; gap:18px; }
+  ol.how li { display:flex; gap:14px; }
+  .num { flex:none; width:32px; height:32px; border-radius:999px; background:var(--teal); color:#fff; font-weight:700; display:grid; place-items:center; }
+  ol.how b { display:block; font-size:16px; } ol.how div span { font-size:14px; color:var(--muted); }
+  ol.how .num { font-size:15px; color:#fff; }
+  .plans { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; }
+  .plan { border:1px solid var(--line); border-radius:12px; padding:22px; background:#fff; display:flex; flex-direction:column; gap:8px; }
+  .plan.main { border:2px solid var(--teal); background:var(--soft); }
+  .plan h3 { margin:0; font-size:18px; } .plan p { margin:0; font-size:14px; color:var(--muted); }
+  .trust { display:flex; flex-wrap:wrap; gap:24px; align-items:center; justify-content:space-between; border-top:1px solid var(--line); padding:28px 0; }
+  .chips { display:flex; flex-wrap:wrap; gap:10px; font-weight:600; font-size:14px; }
+  .chips span { border:1px solid var(--line); border-radius:8px; padding:8px 14px; }
+  .final { background:var(--teal); color:#fff; text-align:center; }
+  .final .wrap { padding-top:48px; padding-bottom:48px; display:flex; flex-direction:column; align-items:center; gap:16px; }
+  .final h2 { margin:0; color:#fff; } .final p { margin:0; color:#E3F4F7; max-width:560px; }
+  .btn.white { background:#fff; color:var(--teal); } .btn.white:hover { color:var(--teal-dark); }
+  .signup { background:#fff; color:var(--ink); border-radius:16px; padding:28px; width:100%; max-width:460px; text-align:left;
+            display:flex; flex-direction:column; gap:16px; box-shadow:0 18px 40px rgba(0,0,0,.18); }
+  .signup label { display:flex; flex-direction:column; gap:6px; font-size:14px; font-weight:600; }
+  .signup input[type=text], .signup input[type=tel] { height:48px; border:1px solid #CFCFD6; border-radius:8px; padding:0 14px;
+            font:inherit; font-weight:400; font-size:16px; }
+  .signup input:focus { outline:2px solid var(--teal); outline-offset:1px; border-color:var(--teal); }
+  .signup small { font-weight:400; color:var(--muted2); font-size:13px; }
+  .signup fieldset { border:0; margin:0; padding:0; display:flex; flex-direction:column; gap:8px; }
+  .signup legend { font-size:14px; font-weight:600; padding:0; margin-bottom:8px; }
+  .opts { display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:8px; }
+  .opts label { flex-direction:row; align-items:center; justify-content:center; gap:8px; height:46px; border:1px solid #CFCFD6;
+            border-radius:8px; font-weight:500; cursor:pointer; }
+  .opts label:has(input:checked) { border:2px solid var(--teal); background:var(--tint); color:var(--teal-dark); font-weight:600; }
+  .opts input { accent-color:var(--teal); }
+  .signup .btn { width:100%; }
+  .signup .fine { margin:0; font-size:12.5px; color:var(--muted2); }
+  .signup .err { margin:0; font-size:14px; color:#B42318; }
+  .done { text-align:center; padding:12px 0; } .done b { display:block; font-size:20px; margin-bottom:6px; color:var(--teal-dark); }
+  footer { padding:24px 0; font-size:13px; color:var(--muted2); }
+  footer .wrap { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; }
+  @media (max-width:640px) { nav a.link { display:none; } .phone { transform:scale(.92); } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#">
+      <span class="mark"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+      Merqa
+    </a>
+    <nav aria-label="Principal">
+      <a class="link" href="#funciones">Funciones</a>
+      <a class="link" href="#como">Cómo funciona</a>
+      <a class="link" href="#planes">Planes</a>
+      <a class="btn primary small" href="#probar">Quiero probarlo</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <span class="pill">Para negocios y puestos de mercado en Perú</span>
+        <h1>Boletas, inventario e impuestos en un solo sistema</h1>
+        <p class="lead">Emite boletas desde WhatsApp, lleva tu inventario al día y ten listo el reporte para tu contador. Funciona con el sistema de facturación que ya usas.</p>
+        <div class="ctas">
+          <a class="btn primary" href="#probar">Quiero probarlo gratis</a>
+          <a class="btn ghost" href="#como">Ver cómo funciona</a>
+        </div>
+      </div>
+      <figure class="phone" role="img" aria-label="Conversación en WhatsApp: captura del Yape, productos y boleta aceptada" style="margin:0 auto">
+        <div class="screen">
+          <div class="chat-top">
+            <span class="mark" style="background:#E3F4F7;width:30px;height:30px;border-radius:999px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#0B7285" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span>
+            <span><b>Merqa</b><br><small style="color:#E3F4F7">en línea</small></span>
+          </div>
+          <div class="chat">
+            <div class="yape"><div><small style="color:#52525A">Captura de Yape</small><b style="font-size:16px">S/ 155.00</b></div></div>
+            <div class="msg">Recibí Yape de <b>S/ 155.00</b>. ¿Qué se llevó?</div>
+            <div class="msg me">10 kilos ají causa, 10 kilos ajo pelado</div>
+            <div class="msg" style="width:220px">• 10 kg Ají Causa × 6.50 = 65.00<br>• 10 kg Ajo Pelado × 9.00 = 90.00<br><b>TOTAL S/ 155.00</b>
+              <div style="margin-top:6px;border-top:1px solid #E4E4E9;padding-top:6px;text-align:center;color:#0B7285;font-weight:600">Emitir boleta</div></div>
+            <div class="msg">✓ Boleta <b>BM02-00000124</b> aceptada. Aquí está el PDF para tu cliente.</div>
+          </div>
+        </div>
+      </figure>
+    </div>
+  </section>
+
+  <section class="band" id="funciones">
+    <div class="wrap">
+      <h2>Todo lo que tu negocio necesita para estar en regla</h2>
+      <div class="grid4">
+        <article class="card">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></span>
+          <h3>Boletas por WhatsApp</h3>
+          <p>Manda la captura del Yape, di qué se llevó y confirma. La boleta sale en tu sistema con la forma de pago y el número de operación.</p>
+        </article>
+        <article class="card">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/></svg></span>
+          <h3>Control de inventario</h3>
+          <p>Cada factura de compra suma y cada boleta resta. Sabes qué tienes, qué se está acabando y cuánto vale tu mercadería.</p>
+        </article>
+        <article class="card">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span>
+          <h3>Reportes e impuestos</h3>
+          <p>Ventas, compras, gastos e IGV estimado del mes, en un Excel listo para tu contador. Para revisar con él, no reemplaza su trabajo.</p>
+        </article>
+        <article class="card">
+          <span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+          <h3>Protección contra capturas falsas</h3>
+          <p>Antes de boletear el pago de un cliente, Merqa te pide confirmarlo en tu propio Yape. Ninguna boleta por un pago que no llegó.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="como" style="background:var(--soft)">
+    <div class="wrap steps">
+      <div style="flex:1 1 420px;min-width:0">
+        <h2>Así de fácil, desde el puesto</h2>
+        <ol class="how">
+          <li><span class="num">1</span><div><b>Manda la captura del pago</b><span>Yape, Plin, tarjeta o efectivo. Merqa lee el monto y el número de operación.</span></div></li>
+          <li><span class="num">2</span><div><b>Di qué se llevó</b><span>Escríbelo o manda un audio. Reconoce tus productos y sus precios.</span></div></li>
+          <li><span class="num">3</span><div><b>Confirma y listo</b><span>La boleta sale en tu sistema, el inventario se actualiza y el reporte del mes se arma solo.</span></div></li>
+        </ol>
+      </div>
+      <div style="flex:1 1 320px;min-width:0" class="card">
+        <h3>¿No tienes sistema de facturación?</h3>
+        <p>Te ayudamos a elegir el que más te conviene según tu tamaño, o usa un plan con todo incluido.</p>
+        <p style="margin-top:6px"><b style="color:#111113">Funciona hoy con:</b> Mifact. Pronto: Nubefact y otros.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="planes">
+    <div class="wrap">
+      <h2>Planes</h2>
+      <p style="margin:-8px 0 20px;color:#52525A">Estamos en piloto con negocios de Chiclayo. Los primeros negocios lo prueban gratis.</p>
+      <div class="plans">
+        <div class="plan"><h3>Prueba</h3><p>Gratis durante el piloto. Boletas por WhatsApp y resumen del día.</p></div>
+        <div class="plan main"><h3>Conecta</h3><p>Si ya tienes Mifact u otro sistema. Boletas, inventario y reporte para el contador.</p></div>
+        <div class="plan"><h3>Todo incluido</h3><p>Si aún no tienes sistema: las boletas electrónicas vienen incluidas. Muy pronto.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap trust">
+    <div class="chips"><span>Mifact</span><span>Yape · Plin · tarjeta · efectivo</span><span>SUNAT</span></div>
+    <p style="margin:0;max-width:440px;font-size:14px;color:#52525A">Nunca te pedimos tu clave SOL ni datos de tarjeta. Tus datos se guardan cifrados. <a href="privacidad.html">Política de privacidad</a></p>
+  </div>
+
+  <section class="final" id="probar">
+    <div class="wrap">
+      <h2>¿Quieres probar Merqa en tu negocio?</h2>
+      <p>Déjanos tus datos y te escribimos por WhatsApp para ayudarte a empezar. Toma 30 segundos.</p>
+      <form class="signup" id="signup" novalidate>
+        <label>Nombre y negocio
+          <input type="text" name="entry.578275664" required autocomplete="name" placeholder="Ej: Sonia – abarrotes">
+        </label>
+        <label>Celular con WhatsApp
+          <input type="tel" name="entry.887364492" required inputmode="numeric" autocomplete="tel" placeholder="9XX XXX XXX">
+          <small>Te escribimos a este número. No hacemos llamadas de venta.</small>
+        </label>
+        <fieldset>
+          <legend>¿Ya emites boletas electrónicas?</legend>
+          <div class="opts">
+            <label><input type="radio" name="entry.1605190802" value="Si" required> Sí</label>
+            <label><input type="radio" name="entry.1605190802" value="No"> No</label>
+            <label><input type="radio" name="entry.1605190802" value="No se"> No sé</label>
+          </div>
+        </fieldset>
+        <p class="err" id="err" role="alert" hidden></p>
+        <button class="btn primary" type="submit">Quiero probarlo gratis</button>
+        <p class="fine">No te pedimos claves, clave SOL ni datos de tarjeta. Al enviar aceptas nuestra <a href="privacidad.html">política de privacidad</a>.</p>
+      </form>
+    </div>
+  </section>
+<script>
+(function () {
+  var URL = "https://docs.google.com/forms/d/e/1FAIpQLSe54dasSIUsW1TncFMUqt_K_TMhZMb2wR7hNdrP_8Uq7qyb0A/formResponse";
+  var f = document.getElementById("signup"), err = document.getElementById("err");
+  f.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = f.elements["entry.578275664"].value.trim();
+    var cel = f.elements["entry.887364492"].value.replace(/\D/g, "").replace(/^51(?=9\d{8}$)/, "");
+    var pick = f.querySelector('input[name="entry.1605190802"]:checked');
+    var msg = !name ? "Escribe tu nombre y el de tu negocio." :
+              !/^9\d{8}$/.test(cel) ? "Revisa el celular: son 9 dígitos y empieza con 9." :
+              !pick ? "Elige si ya emites boletas electrónicas." : "";
+    if (msg) { err.textContent = msg; err.hidden = false; return; }
+    err.hidden = true;
+    var data = new URLSearchParams();
+    data.append("entry.578275664", name);
+    data.append("entry.887364492", cel);
+    data.append("entry.1605190802", pick.value);
+    var btn = f.querySelector("button"); btn.disabled = true; btn.textContent = "Enviando…";
+    fetch(URL, { method: "POST", mode: "no-cors", body: data })
+      .then(function () {
+        f.innerHTML = '<div class="done"><b>¡Listo, gracias!</b>Te escribimos por WhatsApp en las próximas 24 horas.</div>';
+      })
+      .catch(function () {
+        btn.disabled = false; btn.textContent = "Quiero probarlo gratis";
+        err.textContent = "No se pudo enviar. Revisa tu internet e inténtalo otra vez."; err.hidden = false;
+      });
+  });
+})();
+</script>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Merqa · Chiclayo, Perú</span>
+    <a href="privacidad.html">Política de privacidad</a>
+  </div>
+</footer>
+</body>
+</html>
