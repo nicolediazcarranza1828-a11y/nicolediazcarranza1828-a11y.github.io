@@ -1,81 +1,129 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-PE">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sobre nosotros | Merqa</title>
-<meta name="description" content="Merqa nació en un puesto del Mercado Moshoqueque, en Chiclayo. Conoce nuestra historia y lo que nos importa.">
-<meta property="og:title" content="Sobre nosotros | Merqa">
-<meta property="og:description" content="Merqa nació en un puesto del Mercado Moshoqueque, en Chiclayo. Conoce nuestra historia y lo que nos importa.">
-<meta name="theme-color" content="#063F4A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFC845'/%3E%3Cpath d='M7 13l2.5-6h13L25 13M7 13c0 2 1.5 3.5 3 3.5s3-1.5 3-3.5c0 2 1.5 3.5 3 3.5s3-1.5 3-3.5c0 2 1.5 3.5 3 3.5s3-1.5 3-3.5M9 16.5V25h14v-8.5' fill='none' stroke='%230F2A30' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Sobre nosotros: nacimos en el Mercado Moshoqueque | Merqa</title>
+<meta name="description" content="Merqa nació en un puesto del Mercado Moshoqueque, en Chiclayo. Conoce nuestra historia, nuestro propósito y hacia dónde vamos.">
+<link rel="canonical" href="https://merqa.pe/nosotros.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Merqa">
+<meta property="og:locale" content="es_PE">
+<meta property="og:title" content="Sobre nosotros: nacimos en el Mercado Moshoqueque | Merqa">
+<meta property="og:description" content="Merqa nació en un puesto del Mercado Moshoqueque, en Chiclayo. Conoce nuestra historia, nuestro propósito y hacia dónde vamos.">
+<meta property="og:url" content="https://merqa.pe/nosotros.html">
+<meta property="og:image" content="https://merqa.pe/og-merqa.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#103E46">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="merqa.css">
 </head>
 <body>
-<div class="band-top" aria-hidden="true"></div>
-<header class="top">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="hdr">
+  <div class="franja" aria-hidden="true"></div>
   <div class="wrap bar">
-    <a class="logo" href="index.html" aria-label="Merqa, inicio"><span class="m"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F2A30" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/><path d="M5 12v8h14v-8"/></svg></span>merqa</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    <nav class="main" id="menu" aria-label="Principal">
-      <a class="l" href="index.html#servicios">Servicios</a>
-      <a class="l" href="index.html#negocios">Para tu negocio</a>
-      <a class="l" href="index.html#planes">Planes</a>
-      <a class="l" href="nosotros.html" aria-current="page">Nosotros</a>
-      <a class="l" href="contacto.html">Contacto</a>
-      <a class="btn sun small" href="index.html#probar">Pruébalo gratis</a>
-    </nav>
+    <a class="brand" href="index.html" aria-label="Merqa, ir al inicio"><img src="logo-claro.svg" alt="Merqa" width="148" height="43"></a>
+    <ul class="nav" id="nav" aria-label="Navegación principal">
+      <li><button class="nav-top" aria-expanded="false" aria-controls="m-prod">Productos <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega" id="m-prod"><div class="wrap mega-in"><a class="mi c-ventas" href="producto-ventas.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span><b>Gestión de ventas</b><span>Registra cada venta desde WhatsApp y entiende cuánto vendes.</span></span></a><a class="mi c-inventario" href="producto-inventario.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></span><span><b>Inventario</b><span>Lo que vendes y lo que compras mueven tu stock.</span></span></a><a class="mi c-catalogo" href="producto-catalogo.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4L13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span><b>Catálogo</b><span>Tus productos, precios y unidades en un solo lugar.</span></span></a><a class="mi c-comprobantes" href="producto-comprobantes.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><span><b>Boletas y comprobantes</b><span>Boletas electrónicas con tu sistema de facturación.</span></span></a><a class="mi c-reportes" href="producto-reportes.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg></span><span><b>Reportes</b><span>Tus números del día y del mes, claros y en Excel.</span></span></a><a class="mi c-tributario" href="producto-tributario.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h2M14 18h2"/></svg></span><span><b>Información tributaria</b><span>Llega al cierre del mes con todo ordenado.</span></span></a>
+          <div class="mega-side"><b>Una venta lo conecta todo</b><p>Registras una venta y se actualizan tu inventario, tus reportes y tu información del mes.</p>
+            <div class="mini"><div class="r"><span>Venta registrada</span><b>S/ 155.00</b></div><div class="r"><span>Ají causa</span><b>48 → 38 kg</b></div><div class="r"><span>Reporte del mes</span><b>+1 fila</b></div></div>
+            <a class="btn btn-pri btn-s" href="productos.html">Ver todos los productos</a></div>
+        </div></div></li>
+      <li><button class="nav-top" aria-expanded="false" aria-controls="m-sol">Soluciones <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega" id="m-sol"><div class="wrap mega-in"><a class="mi c-mercados" href="solucion-mercados.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/><path d="M5 12v8h14v-8"/></svg></span><span><b>Puestos de mercado</b><span>Ventas por kilo, saco o unidad, sin parar de atender.</span></span></a><a class="mi c-bodegas" href="solucion-bodegas.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/><path d="M4 11h16"/></svg></span><span><b>Bodegas</b><span>Muchas ventas pequeñas, cada una en orden.</span></span></a><a class="mi c-minimarkets" href="solucion-minimarkets.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h9.8a1 1 0 0 0 1-.8L21 7H6"/></svg></span><span><b>Minimarkets</b><span>Cientos de productos y un stock que sí cuadra.</span></span></a><a class="mi c-mayoristas" href="solucion-mayoristas.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M7 21v-8h10v8M7 17h10"/></svg></span><span><b>Mayoristas</b><span>Volumen alto, compras grandes y márgenes claros.</span></span></a><a class="mi c-distribuidores" href="solucion-distribuidores.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7"/><circle cx="5" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><span><b>Distribuidores</b><span>Entradas, salidas y clientes bajo control.</span></span></a><a class="mi c-contadores" href="solucion-contadores.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span><b>Contadores</b><span>Recibe la información de tus clientes ordenada.</span></span></a>
+          <div class="mega-side"><b>¿Qué negocio tienes?</b><p>Cada negocio vende distinto. Mira cómo Merqa se adapta al tuyo.</p><a class="btn btn-pri btn-s" href="index.html#negocios">Elegir mi negocio</a></div>
+        </div></div></li>
+      <li><button class="nav-top" aria-expanded="false" aria-controls="m-rec">Recursos <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega" id="m-rec"><div class="wrap mega-in cols4">
+          <a class="mi c-reportes" href="academy.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#103E46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span><span><b>Merqa Academy</b><span>Guías prácticas para organizar tu negocio.</span></span></a>
+          <a class="mi c-catalogo" href="herramientas.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8v4H8zM8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg></span><span><b>Herramientas gratuitas</b><span>Calcula tu margen y tu precio de venta.</span></span></a>
+          <a class="mi c-inventario" href="ayuda.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01"/></svg></span><span><b>Centro de ayuda</b><span>Cómo empezar y cómo usar Merqa.</span></span></a>
+          <a class="mi c-comprobantes" href="ayuda.html#preguntas"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Preguntas frecuentes</b><span>Respuestas claras, por tema.</span></span></a>
+        </div></div></li>
+      <li><button class="nav-top" aria-expanded="false" aria-controls="m-emp">Empresa <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega" id="m-emp"><div class="wrap mega-in cols4">
+          <a class="mi c-ventas" href="nosotros.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.7 6 5.5"/></svg></span><span><b>Sobre nosotros</b><span>Quiénes somos y por qué existimos.</span></span></a>
+          <a class="mi c-catalogo" href="nosotros.html#historia"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16"/></svg></span><span><b>Nuestra historia</b><span>Nacimos en el Mercado Moshoqueque.</span></span></a>
+          <a class="mi c-tributario" href="nosotros.html#impacto"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M6 20V12M11 20V8M16 20v-5M21 20V4"/></svg></span><span><b>Nuestro impacto</b><span>Tecnología para el comercio peruano.</span></span></a>
+          <a class="mi c-inventario" href="nos-importa.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b>Nos importa</b><span>Tus datos, tu confianza y nuestros límites.</span></span></a>
+        </div></div></li>
+      <li><a class="nav-top" href="precios.html">Precios</a></li>
+      <li><a class="nav-top" href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="hdr-ctas">
+      <a class="btn btn-pri btn-s" href="#probar" data-track="cta_click">Probar Merqa</a>
+      <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
   </div>
 </header>
+<main id="main">
 
-<main>
-  <section class="page-hero rombos">
-    <div class="wrap">
-      <span class="chip"><i>✓</i>Hecho en Chiclayo, Perú</span>
-      <h1 style="margin-top:20px">Nacimos en el mercado</h1>
-      <p class="lede">Somos un equipo peruano que construye tecnología simple para quien vende todos los días.</p>
+<section class="p-hero c-ventas">
+  <div class="wrap">
+    <div>
+      <nav class="crumbs" aria-label="Ruta"><a href="index.html">Inicio</a> / Sobre nosotros</nav>
+      <span class="kicker">Sobre nosotros</span>
+      <h1>Nacimos en un mercado. Crecemos con quienes lo hacen posible.</h1>
+      <p class="lede">Somos un equipo peruano que construye tecnología simple para quienes venden todos los días: en el mercado, en la bodega y en el almacén.</p>
     </div>
-  </section>
-
-  <section>
-    <div class="wrap" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:56px;align-items:start" id="historia">
-      <div class="prose">
-        <h2 style="margin-bottom:24px">Nuestra historia</h2>
-        <p>Mi madrina vende en el Mercado Moshoqueque hace años. Abarrotes, ajíes, especias: un puesto que no para en todo el día. Cuando llegó la obligación de dar boleta electrónica, su día se hizo más largo. Atendía, cobraba por Yape y, en la noche, con el cansancio encima, hacía las boletas una por una.</p>
-        <p>Merqa empezó como una forma de ayudarla a ella: que la boleta salga en el momento, desde el mismo WhatsApp donde ya le llegan los pagos. Después vino el inventario, el catálogo y el reporte para su contador.</p>
-        <p>Mientras lo construíamos, entendimos que no era solo su problema. Es el de miles de comerciantes en mercados, bodegas y minimarkets de todo el Perú. Por eso hoy Merqa es para todos ellos.</p>
-        <p><b>Queremos que cada comerciante del Perú venda tranquilo, con sus cuentas en orden y más tiempo para su negocio y su familia.</b></p>
+    <figure class="ph c-ventas" style="margin:0"><div class="fb" aria-hidden="true"><div style="max-width:380px;color:#fff;font:800 clamp(26px,3vw,38px)/1.1 var(--h)">«Si sabes usar WhatsApp, sabes usar Merqa.»</div></div><img src="foto-historia.jpg" alt="El puesto del Mercado Moshoqueque donde nació Merqa" loading="lazy" decoding="async" onerror="this.remove()"></figure>
+  </div>
+</section>
+<section class="sec" id="historia" style="background:#fff">
+  <div class="wrap prose">
+    <span class="kicker c-ventas">Nuestra historia</span>
+    <h2 style="margin-top:0">Todo empezó en Moshoqueque</h2>
+    <p>Merqa nació mirando de cerca un puesto de abarrotes del Mercado Moshoqueque, en Chiclayo. Un puesto que no para en todo el día: clientes, pagos por Yape, mercadería que llega y mercadería que sale.</p>
+    <p>Cuando tocaba dar comprobante electrónico, el día se hacía más largo. Se atendía, se cobraba y, en la noche, con el cansancio encima, se hacían las boletas una por una. El inventario se llevaba a ojo y el fin de mes era una carrera para juntar todo para el contador.</p>
+    <p>La primera idea fue simple: que la boleta salga en el momento, desde el mismo WhatsApp donde ya llegan los pagos. Después vinieron el catálogo, el inventario y los reportes, porque una venta no termina en la boleta: mueve todo el negocio.</p>
+    <p>Mientras lo construíamos entendimos que no era el problema de un solo puesto. Es el de miles de comerciantes en mercados, bodegas, minimarkets y almacenes de todo el Perú.</p>
+    <div class="tip"><p><b>Nuestra misión:</b> que cada comerciante del Perú tenga su negocio en orden, con tecnología que entiende cómo vende.</p></div>
+  </div>
+</section>
+<section class="sec impact" id="impacto">
+  <div class="wrap">
+    <figure class="ph c-tributario" style="margin:0"><div class="fb" aria-hidden="true"><div class="ui c-tributario"><div class="ui-h"><b><i></i>Nuestro propósito</b><span></span></div><div class="ui-b"><div class="ui-r"><span>Acercar tecnología</span><b>al comercio de siempre</b></div><div class="ui-r"><span>Bajar barreras</span><b>con WhatsApp</b></div><div class="ui-r"><span>Ordenar</span><b>para crecer</b></div></div></div></div><img src="foto-familia.jpg" alt="Familia trabajando junta en su negocio" loading="lazy" decoding="async" onerror="this.remove()"><div class="ph-grad"></div><div class="ph-cap">Negocios familiares del Perú</div></figure>
+    <div>
+      <span class="kicker c-tributario">Nuestro impacto</span>
+      <h2>El futuro del comercio también nace en los mercados.</h2>
+      <p class="lede">Queremos acercar herramientas tecnológicas al comerciante tradicional, reducir las barreras digitales y facilitar que los pequeños negocios se organicen y crezcan.</p>
+      <div class="pillars">
+        <div class="c-ventas"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></i><div><b>Sin barreras</b><span>Funciona en WhatsApp, en español y sin instalar nada.</span></div></div>
+        <div class="c-inventario"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.8-4-5.6"/></svg></i><div><b>Con acompañamiento</b><span>Una persona configura Merqa contigo.</span></div></div>
+        <div class="c-reportes"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#103E46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M6 20V12M11 20V8M16 20v-5M21 20V4"/></svg></i><div><b>Medido con honestidad</b><span>Publicaremos resultados del piloto cuando estén medidos y verificados.</span></div></div>
       </div>
-      <div class="ill" style="background-image:url(./mercado.svg)"><img src="historia.jpg" alt="El puesto donde nació Merqa" loading="lazy" onerror="this.remove()"></div>
     </div>
-  </section>
-
-  <section id="nos-importa" style="background:#fff;padding-top:0">
-    <div class="wrap">
-      <h2>Lo que nos importa</h2>
-      <p class="lede">Las reglas que seguimos para cada cosa que construimos.</p>
-      <div class="values"><div class="value"><h3>Primero, el comerciante</h3><p>Diseñamos para quien atiende con una mano y cobra con la otra. Si no se puede usar en medio de una venta, no sirve.</p></div><div class="value"><h3>Simple de verdad</h3><p>Nada de menús complicados ni palabras técnicas. Si tu ayudante no lo entiende en cinco minutos, lo cambiamos.</p></div><div class="value"><h3>Tus cuentas en regla</h3><p>Queremos que vendas tranquilo: cada pago con su boleta y tu contador con todo ordenado.</p></div><div class="value"><h3>Transparencia</h3><p>Precios claros antes de cobrar nada. Sin letras pequeñas, sin contratos amarrados.</p></div><div class="value"><h3>Tus datos, tuyos</h3><p>Nunca pedimos tu clave SOL. Guardamos tus datos cifrados y no los vendemos a nadie.</p></div><div class="value"><h3>Hecho en el Perú</h3><p>Nacimos en un mercado de Chiclayo y construimos para la forma en que de verdad se vende en el Perú.</p></div></div>
+  </div>
+</section>
+<section class="sec" style="background:#fff">
+  <div class="wrap">
+    <span class="kicker">El camino</span>
+    <h2>Dónde estamos y hacia dónde vamos</h2>
+    <div class="steps">
+      <div class="step c-ventas"><span class="n">2026 · La idea</span><p>Nace Merqa en el Mercado Moshoqueque, mirando el día a día de un puesto de abarrotes.</p></div>
+      <div class="step c-inventario"><span class="n">Hoy · El piloto</span><p>Ventas y boletas por WhatsApp con comerciantes de Chiclayo, catálogo e inventario en prueba.</p></div>
+      <div class="step c-comprobantes"><span class="n">Lo que viene</span><p>Panel web, alertas de stock, facturas y más sistemas de facturación.</p></div>
     </div>
-  </section>
-
-  <section class="final rombos">
-    <div class="wrap">
-      <div>
-        <h2>Súmate al piloto</h2>
-        <p class="lede">Los primeros negocios lo prueban gratis y nos ayudan a construir Merqa a su medida.</p>
-        <ol>
-          <li>Llenas este formulario en 30 segundos</li>
-          <li>Te escribimos en menos de 24 horas</li>
-          <li>Haces tu primera boleta con nuestra ayuda</li>
-        </ol>
-      </div>
-      <form class="signup" data-google novalidate>
+    <div class="row-ctas"><a class="btn btn-dark" href="nos-importa.html">Lo que nos importa</a><a class="btn btn-line" href="contacto.html">Contáctanos</a></div>
+  </div>
+</section>
+<section class="final sec" id="probar">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Súmate a la historia de Merqa.</h2>
+      <p class="lede">Los primeros negocios usan Merqa gratis y nos ayudan a construirlo a su medida.</p>
+      <ol><li>Dejas tus datos en 30 segundos</li><li>Te escribimos en menos de 24 horas</li><li>Configuramos todo contigo y empiezas a vender en orden</li></ol>
+    </div>
+    <form class="form" data-lead="nosotros" novalidate>
         <h3>Quiero probar Merqa</h3>
-        <label>Nombre y negocio
-          <input type="text" name="entry.578275664" required autocomplete="name" placeholder="Ej: Sonia, abarrotes">
+        <label>Tu nombre y tu negocio
+          <input type="text" name="entry.578275664" required autocomplete="name" placeholder="Ej: Rosa, abarrotes en Moshoqueque">
         </label>
         <label>Celular con WhatsApp
           <input type="tel" name="entry.887364492" required inputmode="numeric" autocomplete="tel" placeholder="9XX XXX XXX">
@@ -90,57 +138,30 @@
           </div>
         </fieldset>
         <p class="err" role="alert" hidden></p>
-        <button class="btn teal" type="submit">Quiero probarlo gratis</button>
-        <p class="fine">No te pedimos claves, clave SOL ni datos de tarjeta. Al enviar aceptas nuestra <a href="privacidad.html">política de privacidad</a>.</p>
+        <button class="btn btn-dark" type="submit">Quiero probar Merqa</button>
+        <p class="fine">Sin tarjeta y sin compromiso. Nunca te pedimos tu clave SOL. Al enviar aceptas nuestra <a href="privacidad.html">política de privacidad</a>.</p>
       </form>
-    </div>
-  </section>
+  </div>
+</section>
 </main>
-<div class="band-thin" aria-hidden="true"></div>
-<footer>
-  <div class="wrap cols">
+<footer class="ftr">
+  <div class="ftr-band" aria-hidden="true"></div>
+  <div class="wrap top">
     <div>
-      <a class="logo" href="index.html" aria-label="Merqa, inicio"><span class="m"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F2A30" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/><path d="M5 12v8h14v-8"/></svg></span>merqa</a>
-      <p class="about">Tecnología peruana para quien vende todos los días. Hecha en Chiclayo, probada en el mercado.</p>
-      <div class="social">
-          <a data-red="facebook" data-off aria-label="Merqa en Facebook" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg></a>
-          <a data-red="instagram" data-off aria-label="Merqa en Instagram" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg></a>
-          <a data-red="tiktok" data-off aria-label="Merqa en TikTok" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16 3c.3 2.2 1.7 3.8 4 4v3.2c-1.5 0-2.9-.4-4-1.2v6.5A5.5 5.5 0 1 1 10.5 10v3.3a2.3 2.3 0 1 0 2.2 2.3V3z"/></svg></a>
-          <a data-red="whatsapp" data-off aria-label="Escríbenos por WhatsApp" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1.2 2 .9c-.2 1.2-1 1.8-2 1.8-3 0-6.5-3.5-6.5-6.5 0-1 .6-1.8 1.8-2l.9 2z" fill="#fff" stroke="none"/></svg></a>
-        </div>
+      <img class="lg" src="logo-oscuro.svg" alt="Merqa" width="148" height="43">
+      <p class="about">Herramientas para organizar ventas, inventario, catálogo, comprobantes y reportes de los negocios del Perú.</p>
+      <p class="slogan">Tecnología con alma de mercado.</p>
+      <div class="social"><a data-red="instagram" hidden aria-label="Merqa en Instagram" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></a><a data-red="facebook" hidden aria-label="Merqa en Facebook" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg></a><a data-red="tiktok" hidden aria-label="Merqa en Tiktok" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3c.3 2.2 1.7 3.8 4 4v3.2c-1.5 0-2.9-.4-4-1.2v6.5A5.5 5.5 0 1 1 10.5 10v3.3a2.3 2.3 0 1 0 2.2 2.3V3z"/></svg></a><a data-red="linkedin" hidden aria-label="Merqa en Linkedin" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7h.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a><a data-red="youtube" hidden aria-label="Merqa en Youtube" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a><a data-red="whatsapp" hidden aria-label="Merqa en Whatsapp" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></a></div>
     </div>
-    <div>
-      <h4>Servicios</h4>
-      <ul>
-        <li><a href="index.html#servicios" data-tab="t-boletas">Boletas por WhatsApp</a></li>
-        <li><a href="index.html#servicios" data-tab="t-inventario">Inventario</a></li>
-        <li><a href="index.html#servicios" data-tab="t-catalogo">Catálogo</a></li>
-        <li><a href="index.html#servicios" data-tab="t-reportes">Reportes e impuestos</a></li>
-        <li><a href="index.html#planes">Planes</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Merqa</h4>
-      <ul>
-        <li><a href="nosotros.html">Sobre nosotros</a></li>
-        <li><a href="nosotros.html#nos-importa">Lo que nos importa</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Ayuda</h4>
-      <ul>
-        <li><a href="index.html#preguntas">Preguntas frecuentes</a></li>
-        <li><a href="privacidad.html">Política de privacidad</a></li>
-        <li><a href="mailto:merqa.pe@gmail.com">merqa.pe@gmail.com</a></li>
-      </ul>
-    </div>
+    <div><h4>Productos</h4><ul><li><a href="producto-ventas.html">Gestión de ventas</a></li><li><a href="producto-inventario.html">Inventario</a></li><li><a href="producto-catalogo.html">Catálogo</a></li><li><a href="producto-comprobantes.html">Boletas y comprobantes</a></li><li><a href="producto-reportes.html">Reportes</a></li><li><a href="producto-tributario.html">Información tributaria</a></li></ul></div>
+    <div><h4>Soluciones</h4><ul><li><a href="solucion-mercados.html">Puestos de mercado</a></li><li><a href="solucion-bodegas.html">Bodegas</a></li><li><a href="solucion-minimarkets.html">Minimarkets</a></li><li><a href="solucion-mayoristas.html">Mayoristas</a></li><li><a href="solucion-distribuidores.html">Distribuidores</a></li><li><a href="solucion-contadores.html">Contadores</a></li></ul></div>
+    <div><h4>Empresa</h4><ul><li><a href="nosotros.html">Sobre nosotros</a></li><li><a href="nosotros.html#historia">Nuestra historia</a></li><li><a href="nosotros.html#impacto">Nuestro impacto</a></li><li><a href="nos-importa.html">Nos importa</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+    <div><h4>Recursos</h4><ul><li><a href="academy.html">Merqa Academy</a></li><li><a href="ayuda.html">Centro de ayuda</a></li><li><a href="ayuda.html#preguntas">Preguntas frecuentes</a></li><li><a href="herramientas.html">Herramientas gratuitas</a></li><li><a href="precios.html">Planes y precios</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="privacidad.html">Política de privacidad</a></li><li><a href="nos-importa.html#datos">Uso de tus datos</a></li><li><a href="nos-importa.html#limites">Límites del servicio</a></li></ul></div>
   </div>
-  <div class="legal wrap">
-    <span>© 2026 Merqa. Hecho en Chiclayo, Perú.</span>
-    <span>Nunca te pediremos tu clave SOL ni datos de tarjeta.</span>
-  </div>
+  <div class="wrap bottom"><span>© 2026 Merqa. Perú.</span><span><a href="mailto:merqa.pe@gmail.com">merqa.pe@gmail.com</a></span><span>Nunca te pediremos tu clave SOL ni los datos de tu tarjeta.</span></div>
 </footer>
-<script src="app.js"></script>
+<div class="consent" role="dialog" aria-label="Uso de cookies de medición"><p>Usamos cookies de medición para saber qué partes de la web sirven y mejorarla. No vendemos tus datos.</p><div><button class="btn btn-dark btn-s" data-consent="yes">Aceptar</button><button class="btn btn-line btn-s" data-consent="no">No, gracias</button></div></div>
+<script src="merqa.js" defer></script>
 </body>
 </html>

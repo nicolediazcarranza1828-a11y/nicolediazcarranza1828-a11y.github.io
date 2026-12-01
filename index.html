@@ -1,396 +1,474 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-PE">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Merqa: boletas, inventario e impuestos para tu negocio</title>
-<meta name="description" content="Merqa emite tus boletas por WhatsApp, lleva tu inventario y catálogo al día y arma el reporte de impuestos para tu contador. Tecnología peruana para mercados, bodegas y minimarkets.">
-<meta property="og:title" content="Merqa: boletas, inventario e impuestos para tu negocio">
-<meta property="og:description" content="Merqa emite tus boletas por WhatsApp, lleva tu inventario y catálogo al día y arma el reporte de impuestos para tu contador. Tecnología peruana para mercados, bodegas y minimarkets.">
-<meta name="theme-color" content="#063F4A">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FFC845'/%3E%3Cpath d='M7 13l2.5-6h13L25 13M7 13c0 2 1.5 3.5 3 3.5s3-1.5 3-3.5c0 2 1.5 3.5 3 3.5s3-1.5 3-3.5c0 2 1.5 3.5 3 3.5s3-1.5 3-3.5M9 16.5V25h14v-8.5' fill='none' stroke='%230F2A30' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Merqa · Ventas, inventario y comprobantes para tu negocio en Perú</title>
+<meta name="description" content="Organiza tus ventas, controla tu inventario, administra tu catálogo y llega al cierre del mes en orden. Hecho para mercados, bodegas, minimarkets y mayoristas del Perú.">
+<link rel="canonical" href="https://merqa.pe/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Merqa">
+<meta property="og:locale" content="es_PE">
+<meta property="og:title" content="Merqa · Ventas, inventario y comprobantes para tu negocio en Perú">
+<meta property="og:description" content="Organiza tus ventas, controla tu inventario, administra tu catálogo y llega al cierre del mes en orden. Hecho para mercados, bodegas, minimarkets y mayoristas del Perú.">
+<meta property="og:url" content="https://merqa.pe/">
+<meta property="og:image" content="https://merqa.pe/og-merqa.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#103E46">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="merqa.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Merqa", "url": "https://merqa.pe", "logo": "https://merqa.pe/logo-claro.svg", "email": "merqa.pe@gmail.com", "areaServed": "PE", "slogan": "Tecnología con alma de mercado."}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Merqa", "applicationCategory": "BusinessApplication", "operatingSystem": "WhatsApp, Web", "description": "Gestión de ventas, inventario, catálogo, comprobantes y reportes para negocios del Perú.", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "PEN", "description": "Gratis durante el piloto"}}</script>
 </head>
 <body>
-<div class="band-top" aria-hidden="true"></div>
-<header class="top">
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="hdr">
+  <div class="franja" aria-hidden="true"></div>
   <div class="wrap bar">
-    <a class="logo" href="index.html" aria-label="Merqa, inicio"><span class="m"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F2A30" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/><path d="M5 12v8h14v-8"/></svg></span>merqa</a>
-    <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
-    <nav class="main" id="menu" aria-label="Principal">
-      <a class="l" href="#servicios">Servicios</a>
-      <a class="l" href="#negocios">Para tu negocio</a>
-      <a class="l" href="#planes">Planes</a>
-      <a class="l" href="nosotros.html">Nosotros</a>
-      <a class="l" href="contacto.html">Contacto</a>
-      <a class="btn sun small" href="#probar">Pruébalo gratis</a>
-    </nav>
+    <a class="brand" href="index.html" aria-label="Merqa, ir al inicio"><img src="logo-claro.svg" alt="Merqa" width="148" height="43"></a>
+    <ul class="nav" id="nav" aria-label="Navegación principal">
+      <li><button class="nav-top" aria-expanded="false" aria-controls="m-prod">Productos <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega" id="m-prod"><div class="wrap mega-in"><a class="mi c-ventas" href="producto-ventas.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span><b>Gestión de ventas</b><span>Registra cada venta desde WhatsApp y entiende cuánto vendes.</span></span></a><a class="mi c-inventario" href="producto-inventario.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></span><span><b>Inventario</b><span>Lo que vendes y lo que compras mueven tu stock.</span></span></a><a class="mi c-catalogo" href="producto-catalogo.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4L13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span><b>Catálogo</b><span>Tus productos, precios y unidades en un solo lugar.</span></span></a><a class="mi c-comprobantes" href="producto-comprobantes.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span><span><b>Boletas y comprobantes</b><span>Boletas electrónicas con tu sistema de facturación.</span></span></a><a class="mi c-reportes" href="producto-reportes.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg></span><span><b>Reportes</b><span>Tus números del día y del mes, claros y en Excel.</span></span></a><a class="mi c-tributario" href="producto-tributario.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h2M14 18h2"/></svg></span><span><b>Información tributaria</b><span>Llega al cierre del mes con todo ordenado.</span></span></a>
+          <div class="mega-side"><b>Una venta lo conecta todo</b><p>Registras una venta y se actualizan tu inventario, tus reportes y tu información del mes.</p>
+            <div class="mini"><div class="r"><span>Venta registrada</span><b>S/ 155.00</b></div><div class="r"><span>Ají causa</span><b>48 → 38 kg</b></div><div class="r"><span>Reporte del mes</span><b>+1 fila</b></div></div>
+            <a class="btn btn-pri btn-s" href="productos.html">Ver todos los productos</a></div>
+        </div></div></li>
+      <li><button class="nav-top" aria-expanded="false" aria-controls="m-sol">Soluciones <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega" id="m-sol"><div class="wrap mega-in"><a class="mi c-mercados" href="solucion-mercados.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/><path d="M5 12v8h14v-8"/></svg></span><span><b>Puestos de mercado</b><span>Ventas por kilo, saco o unidad, sin parar de atender.</span></span></a><a class="mi c-bodegas" href="solucion-bodegas.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l8-5 8 5v13"/><path d="M9 21v-6h6v6"/><path d="M4 11h16"/></svg></span><span><b>Bodegas</b><span>Muchas ventas pequeñas, cada una en orden.</span></span></a><a class="mi c-minimarkets" href="solucion-minimarkets.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12.4a1 1 0 0 0 1 .8h9.8a1 1 0 0 0 1-.8L21 7H6"/></svg></span><span><b>Minimarkets</b><span>Cientos de productos y un stock que sí cuadra.</span></span></a><a class="mi c-mayoristas" href="solucion-mayoristas.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21V9l9-6 9 6v12"/><path d="M7 21v-8h10v8M7 17h10"/></svg></span><span><b>Mayoristas</b><span>Volumen alto, compras grandes y márgenes claros.</span></span></a><a class="mi c-distribuidores" href="solucion-distribuidores.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1zM14 10h4l3 3v3h-7"/><circle cx="5" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><span><b>Distribuidores</b><span>Entradas, salidas y clientes bajo control.</span></span></a><a class="mi c-contadores" href="solucion-contadores.html" data-track="menu_click"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><span><b>Contadores</b><span>Recibe la información de tus clientes ordenada.</span></span></a>
+          <div class="mega-side"><b>¿Qué negocio tienes?</b><p>Cada negocio vende distinto. Mira cómo Merqa se adapta al tuyo.</p><a class="btn btn-pri btn-s" href="index.html#negocios">Elegir mi negocio</a></div>
+        </div></div></li>
+      <li><button class="nav-top" aria-expanded="false" aria-controls="m-rec">Recursos <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega" id="m-rec"><div class="wrap mega-in cols4">
+          <a class="mi c-reportes" href="academy.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#103E46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8l10-5 10 5-10 5z"/><path d="M6 10v5c0 1.7 2.7 3 6 3s6-1.3 6-3v-5"/></svg></span><span><b>Merqa Academy</b><span>Guías prácticas para organizar tu negocio.</span></span></a>
+          <a class="mi c-catalogo" href="herramientas.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8v4H8zM8 14h.01M12 14h.01M16 14h.01M8 18h.01M12 18h.01M16 18h.01"/></svg></span><span><b>Herramientas gratuitas</b><span>Calcula tu margen y tu precio de venta.</span></span></a>
+          <a class="mi c-inventario" href="ayuda.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.7M12 17h.01"/></svg></span><span><b>Centro de ayuda</b><span>Cómo empezar y cómo usar Merqa.</span></span></a>
+          <a class="mi c-comprobantes" href="ayuda.html#preguntas"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><span><b>Preguntas frecuentes</b><span>Respuestas claras, por tema.</span></span></a>
+        </div></div></li>
+      <li><button class="nav-top" aria-expanded="false" aria-controls="m-emp">Empresa <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="mega" id="m-emp"><div class="wrap mega-in cols4">
+          <a class="mi c-ventas" href="nosotros.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M15 14.5c3 0 6 1.7 6 5.5"/></svg></span><span><b>Sobre nosotros</b><span>Quiénes somos y por qué existimos.</span></span></a>
+          <a class="mi c-catalogo" href="nosotros.html#historia"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16"/></svg></span><span><b>Nuestra historia</b><span>Nacimos en el Mercado Moshoqueque.</span></span></a>
+          <a class="mi c-tributario" href="nosotros.html#impacto"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M6 20V12M11 20V8M16 20v-5M21 20V4"/></svg></span><span><b>Nuestro impacto</b><span>Tecnología para el comercio peruano.</span></span></a>
+          <a class="mi c-inventario" href="nos-importa.html"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span><b>Nos importa</b><span>Tus datos, tu confianza y nuestros límites.</span></span></a>
+        </div></div></li>
+      <li><a class="nav-top" href="precios.html">Precios</a></li>
+      <li><a class="nav-top" href="contacto.html">Contacto</a></li>
+    </ul>
+    <div class="hdr-ctas">
+      <a class="btn btn-pri btn-s" href="#probar" data-track="cta_click">Probar Merqa</a>
+      <button class="burger" aria-expanded="false" aria-controls="nav" aria-label="Abrir menú"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
   </div>
 </header>
+<main id="main">
 
-<main>
-  <section class="hero" style="padding-bottom:0">
-    <div class="mesh" aria-hidden="true"></div>
-    <div class="wrap">
-      <div style="padding-bottom:80px">
-        <span class="chip in d1"><i>✓</i>Hecho en Chiclayo, probado en el Mercado Moshoqueque</span>
-        <h1 class="in d1">Tú vendes. Merqa hace el papeleo.</h1>
-        <p class="lede in d1">Boletas por WhatsApp, inventario al día, catálogo de productos y el reporte de impuestos para tu contador. Todo en un solo lugar, sin descargar nada.</p>
-        <div class="ctas in d1">
-          <a class="btn sun" href="#probar">Pruébalo gratis</a>
-          <a class="btn ghost" href="#servicios">Mira lo que hace</a>
-        </div>
-        <ul class="assure in d1">
-          <li>Gratis durante el piloto</li>
-          <li>Sin tarjeta</li>
-          <li>Te ayudamos a empezar</li>
-        </ul>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="kicker">Tecnología con alma de mercado</span>
+      <h1 data-ab="hero-title">Todo tu negocio. Más simple. Más conectado.</h1>
+      <p class="lede">Organiza tus ventas, controla tu inventario, administra tus productos y mantén tus cuentas al día. Todo conectado, desde herramientas que ya conoces como WhatsApp.</p>
+      <div class="row-ctas">
+        <a class="btn btn-pri" href="#probar" data-track="cta_click" data-ab="cta-main">Empieza gratis</a>
+        <a class="btn btn-line" href="#demo" data-track="cta_demo">Mira cómo funciona</a>
       </div>
-      <div class="hero-visual" role="img" aria-label="Una comerciante en su puesto. Alrededor: un chat de WhatsApp donde Merqa recibe un pago de 155 soles, una boleta aceptada, las ventas del día y un aviso de stock bajo.">
-        <div class="hero-photo"><img src="hero.jpg" alt="" onerror="this.remove()"></div>
-        <div class="float f-chat in d2" aria-hidden="true">
-          <div class="hd"><i></i>Merqa</div>
-          <div class="bd">
-            <div class="bub me">📷 Captura S/ 155.00</div>
-            <div class="bub">¿Qué se llevó?</div>
-            <div class="bub me">10 kilos de ají causa y 10 de ajo</div>
-            <div class="bub ok"><b>✓ Boleta aceptada.</b> PDF listo.</div>
-          </div>
-        </div>
-        <div class="float f-boleta in d3" aria-hidden="true"><b>Boleta BM02-00000124</b><br>Total S/ 155.00<br><span class="st">✓ Aceptada por SUNAT</span></div>
-        <div class="float f-sales in d4" aria-hidden="true">
-          <small>Vendiste hoy</small>
-          <div class="big">S/ <span data-hoy="1840">0.00</span></div>
-          <div class="spark"><i data-h="30"></i><i data-h="45"></i><i data-h="38"></i><i data-h="62"></i><i data-h="55"></i><i data-h="80"></i><i data-h="100"></i></div>
-        </div>
-        <div class="float f-stock in d5" aria-hidden="true"><small>Se está acabando</small><div class="big">Sillao: 2 cajas</div></div>
+      <div class="trust-line">
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E7A4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Gratis durante el piloto</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E7A4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Sin tarjeta ni contrato</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1E7A4C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Te acompaña una persona</span>
       </div>
     </div>
-  </section>
-
-  <div class="strip" role="list" aria-label="Datos clave">
-    <div class="wrap"><span role="listitem">Funciona con Mifact</span><span role="listitem">Boletas electrónicas para SUNAT</span><span role="listitem">Yape, Plin, efectivo y tarjeta</span><span role="listitem">Soporte en español, por WhatsApp</span></div>
+    <div class="stage" role="img" aria-label="Una comerciante peruana en su puesto. A su alrededor, Merqa conecta una venta por WhatsApp con el inventario, el catálogo, el reporte en Excel, el gráfico de ventas y el resumen del mes.">
+      <figure class="ph c-contadores" style="margin:0"><div class="fb" aria-hidden="true"></div><img src="foto-hero.jpg" alt="Comerciante peruana atendiendo su puesto de arroz y menestras con su celular en la mano" loading="lazy" decoding="async" onerror="this.remove()"></figure>
+      <div class="orbit o-chat" data-step="1" data-k="chat"><div class="ui"><div class="wa-h"><img src="isotipo.svg" alt=""><span>Merqa<small>cuenta de empresa</small></span></div><div class="wa"><div class="m me">Captura de Yape S/ 155.00</div><div class="m">¿Qué se llevó?</div><div class="m me">10 kilos de ají causa y 10 de ajo</div><div class="m"><b style="color:#1E7A4C">✓ Venta registrada</b></div></div></div></div>
+      <div class="orbit o-sale" data-step="2" data-k="sale"><div class="ui c-ventas"><div class="ui-h"><b><i></i>Venta registrada</b><span>Yape</span></div><div class="ui-b"><div class="ui-r"><span>Ají causa · 10 kg</span><b>65.00</b></div><div class="ui-r"><span>Ajo pelado · 10 kg</span><b>90.00</b></div><div class="ui-r"><span>Total</span><b>S/ 155.00</b></div></div></div></div>
+      <div class="orbit o-stock" data-step="3" data-k="stock"><div class="ui c-inventario"><div class="ui-h"><b><i></i>Inventario</b><span>en vivo</span></div><div class="ui-b"><div class="ui-r"><span>Ají causa</span><b data-stock>48 kg</b></div><div class="ui-r"><span>Sillao x12</span><span class="pill warn">2 cajas</span></div></div></div></div>
+      <div class="orbit o-xls" data-step="4" data-k="xls"><div class="ui c-reportes" data-xls><div class="ui-h"><b><i></i>reporte-noviembre.xlsx</b><span>se llena solo</span></div><div class="ui-b"><table class="xl"><thead><tr><th>Venta</th><th class="n">S/</th></tr></thead><tbody><tr><td>Café x2</td><td class=n>32.00</td></tr><tr><td>Mayonesa x1 caja</td><td class=n>148.00</td></tr></tbody><tfoot><tr class="tot"><td>Total del mes</td><td class="n" data-xtot>1,685.00</td></tr></tfoot></table></div></div></div>
+      <div class="orbit o-chart" data-step="5" data-k="chart"><div class="ui c-ventas"><div class="ui-h"><b><i></i>Ventas de la semana</b><span>S/ 3,305</span></div><div class="ui-b"><div data-hbars class="bars "><i style="--v:34%"></i><i style="--v:52%"></i><i style="--v:44%"></i><i style="--v:70%"></i><i style="--v:58%"></i><i style="--v:80%"></i><i style="--v:60%" class=hi></i></div></div></div></div>
+    </div>
   </div>
+</section>
+<div class="ribbon" aria-hidden="true"><div class="track"><span>Ventas</span><span>Inventario</span><span>Catálogo</span><span>Boletas</span><span>Reportes</span><span>Información tributaria</span><span>Mercados</span><span>Bodegas</span><span>Minimarkets</span><span>Mayoristas</span><span>Distribuidores</span><span>Hecho en Perú</span><span>Ventas</span><span>Inventario</span><span>Catálogo</span><span>Boletas</span><span>Reportes</span><span>Información tributaria</span><span>Mercados</span><span>Bodegas</span><span>Minimarkets</span><span>Mayoristas</span><span>Distribuidores</span><span>Hecho en Perú</span></div></div>
 
-  <section id="negocios" data-tabs-section>
-    <div class="wrap">
+<section class="sec" id="ecosistema">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">El ecosistema Merqa</span>
+      <h2>Todo lo que necesitas para que tu negocio avance.</h2>
+      <p class="lede">Seis herramientas que trabajan juntas. Lo que vendes por un lado aparece en todo lo demás, sin volver a escribirlo.</p>
+    </div>
+    <div class="bento">
+      <article class="tile t-a c-ventas rv">
+        <div class="tag"><b><span class="dot"></span>Ventas</b><span class="st st-ok">Disponible</span></div>
+        <h3>Cada venta, registrada mientras atiendes</h3>
+        <p>Manda la captura del pago, escribe "efectivo 32: 2 café" o graba un audio. Merqa entiende y registra.</p>
+        <div class="demo" style="display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:end">
+          <div class="ui"><div class="wa-h"><img src="isotipo.svg" alt=""><span>Merqa<small>cuenta de empresa</small></span></div><div class="wa"><div class="m me">efectivo 32: 2 café</div><div class="m">Registrado: 2 Café Altomayo, S/ 32.00</div></div></div>
+          <div class="ui ui-dark c-ventas"><div class="ui-h"><b><i></i>Hoy</b><span>46 ventas</span></div><div class="ui-b"><div class="bars "><i style="--v:30%"></i><i style="--v:45%"></i><i style="--v:38%"></i><i style="--v:62%"></i><i style="--v:55%"></i><i style="--v:74%"></i><i style="--v:88%" class=hi></i></div></div></div>
+        </div>
+        <a class="link-arrow more" style="color:#F3A9C2" href="producto-ventas.html">Conoce Ventas <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="tile t-b c-inventario rv">
+        <div class="tag"><b><span class="dot"></span>Inventario</b><span class="st st-pil">En piloto</span></div>
+        <h3>Que no te falte mercadería ni te sobre desorden</h3>
+        <p>Las compras suman, las ventas restan. Sabes qué tienes y qué reponer.</p>
+        <div class="demo"><div class="ui c-inventario"><div class="ui-h"><b><i></i>Stock</b><span>hoy</span></div><div class="ui-b"><div class="ui-r"><span>Arroz extra · saco</span><b>14 sacos</b></div><div class="ui-r"><span>Lenteja · kg</span><b>62 kg</b></div><div class="ui-r"><span>Sillao x12</span><span class="pill warn">2 cajas</span></div></div></div></div>
+        <a class="link-arrow more" href="producto-inventario.html">Conoce Inventario <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="tile t-c c-catalogo rv">
+        <div class="tag"><b><span class="dot"></span>Catálogo</b><span class="st st-ok">Disponible</span></div>
+        <h3>Tus productos, siempre organizados</h3>
+        <p>Precio, unidad y tipo de impuesto de cada producto.</p>
+        <div class="demo"><div class="cat-f" data-cat-filter="bento-cat" data-cat-auto aria-label="Filtrar catálogo"><button aria-pressed="true" data-f="todo">Todo</button><button aria-pressed="false" data-f="verduras">Verduras</button><button aria-pressed="false" data-f="especias">Especias</button><button aria-pressed="false" data-f="abarrotes">Abarrotes</button></div><div class="cat-g" id="bento-cat"><div class="prod" data-c="verduras"><span class="pic">AC</span><b>Ají causa</b><small>por kg</small><span class="p">S/ 6.50</span></div><div class="prod" data-c="verduras"><span class="pic">AJ</span><b>Ajo pelado</b><small>por kg</small><span class="p">S/ 9.00</span></div><div class="prod" data-c="especias"><span class="pic">CM</span><b>Comino molido</b><small>por kg</small><span class="p">S/ 12.00</span></div><div class="prod" data-c="abarrotes"><span class="pic">MY</span><b>Mayonesa x12</b><small>por caja</small><span class="p">S/ 148.00</span></div><div class="prod" data-c="abarrotes"><span class="pic">SL</span><b>Sillao x12</b><small>por caja</small><span class="p">S/ 96.00</span></div><div class="prod" data-c="abarrotes"><span class="pic">CF</span><b>Café Altomayo</b><small>por und</small><span class="p">S/ 16.00</span></div></div></div>
+        <a class="link-arrow more" href="producto-catalogo.html">Conoce Catálogo <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="tile t-d c-comprobantes rv">
+        <div class="tag"><b><span class="dot"></span>Comprobantes</b><span class="st st-ok">Disponible</span></div>
+        <h3>Tus ventas, con sus comprobantes en orden</h3>
+        <p>Boletas electrónicas con tu sistema de facturación, después de tu "sí".</p>
+        <div class="demo"><div class="ui c-comprobantes"><div class="ui-h"><b><i></i>Boleta BM02-00000124</b><span>PDF listo</span></div><div class="ui-b"><div class="ui-r"><span>Total</span><b>S/ 155.00</b></div><div class="ui-r"><span>Estado</span><span class="pill ok">Aceptada</span></div></div></div></div>
+        <a class="link-arrow more" href="producto-comprobantes.html">Conoce Comprobantes <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="tile t-e c-reportes rv">
+        <div class="tag"><b><span class="dot"></span>Reportes</b><span class="st st-pil">En piloto</span></div>
+        <h3>Entiende tu negocio con números claros</h3>
+        <p>Tus ventas del mes en un Excel ordenado: por día, producto y forma de pago.</p>
+        <div class="demo"><div class="ui"><div class="ui-h"><b><i></i>ventas-noviembre.xlsx</b><span>Excel</span></div><div class="ui-b"><table class="xl"><thead><tr><th>Concepto</th><th class="n">Soles</th></tr></thead><tbody><tr><td>Ventas con Yape</td><td class=n>9,420.00</td></tr><tr><td>Ventas en efectivo</td><td class=n>7,105.00</td></tr><tr><td>Ventas con Plin</td><td class=n>2,170.00</td></tr></tbody><tfoot><tr class="tot"><td>Total</td><td class="n">18,695.00</td></tr></tfoot></table></div></div></div>
+        <a class="link-arrow more" href="producto-reportes.html">Conoce Reportes <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </article>
+      <article class="tile t-f c-tributario rv">
+        <div>
+          <div class="tag"><b><span class="dot"></span>Información tributaria</b><span class="st st-pil">En piloto</span></div>
+          <h3 style="margin-top:12px">Llega preparado al cierre de cada mes</h3>
+          <p style="margin-top:10px">Tus ventas gravadas y exoneradas separadas, tus comprobantes y tus compras del mes, ordenados para tu contador. Merqa no declara ni paga impuestos por ti: te ayuda a llegar con todo listo.</p>
+          <a class="link-arrow more" style="margin-top:14px" href="producto-tributario.html">Conoce Información tributaria <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="demo" style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
+          <div class="ui c-tributario"><div class="ui-h"><b><i></i>Noviembre</b><span>resumen</span></div><div class="ui-b"><div class="ui-r"><span>Ventas gravadas</span><b>S/ 12,480</b></div><div class="ui-r"><span>Ventas exoneradas</span><b>S/ 6,215</b></div><div class="ui-r"><span>Compras con factura</span><b>S/ 11,240</b></div></div></div>
+          <div class="ui c-tributario"><div class="ui-h"><b><i></i>Para tu contador</b><span>Excel</span></div><div class="ui-b"><div class="ui-r"><span>Boletas emitidas</span><b>650</b></div><div class="ui-r"><span>Facturas de compra</span><b>38</b></div><div class="ui-r"><span>Archivo</span><span class="pill info">Listo</span></div></div></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="sim sec" id="como-funciona" data-sim>
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker" style="color:var(--maiz)">Cómo se conecta</span>
+      <h2>Una venta conecta todo tu negocio.</h2>
+      <p class="lede">Registras una sola vez. Merqa se encarga de que la venta llegue a cada lugar donde la necesitas.</p>
+    </div>
+    <div class="flow"><span class="line" aria-hidden="true"></span><div class="node c-ventas"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><b>Venta</b><span>S/ 155 por Yape</span><span class="res">Registrada</span></div><div class="node c-ventas"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><b>Registro</b><span>Queda en tu historial</span><span class="res">+1 venta hoy</span></div><div class="node c-inventario"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></div><b>Inventario</b><span>Se descuenta lo vendido</span><span class="res">Ají 48 → 38 kg</span></div><div class="node c-comprobantes"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></div><b>Boleta</b><span>Cuando confirmas</span><span class="res">BM02-00000124</span></div><div class="node c-reportes"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18"/></svg></div><b>Reporte</b><span>Se suma al mes</span><span class="res">Total S/ 18,850</span></div><div class="node c-tributario"><div class="ic"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h2M14 18h2"/></svg></div><b>Contador</b><span>Información ordenada</span><span class="res">Lista para el cierre</span></div></div>
+    <div class="sim-ctrl">
+      <button class="btn btn-pri" data-sim-run>Registrar una venta de S/ 155 (demo)</button>
+      <span class="demo-tag">Demostración con datos ficticios</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="negocios" style="background:#fff">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">Para tu negocio</span>
       <h2>¿Qué negocio tienes?</h2>
-      <p class="lede">Merqa se adapta a cómo vendes. Elige el tuyo.</p>
-      <div class="seg-tabs" role="tablist" aria-label="Tipo de negocio"><button class="tab" role="tab" id="s-mercado" aria-controls="p-mercado" aria-selected="true" tabindex="0">Puesto de mercado</button><button class="tab" role="tab" id="s-bodega" aria-controls="p-bodega" aria-selected="false" tabindex="-1">Bodega</button><button class="tab" role="tab" id="s-minimarket" aria-controls="p-minimarket" aria-selected="false" tabindex="-1">Minimarket</button><button class="tab" role="tab" id="s-mayorista" aria-controls="p-mayorista" aria-selected="false" tabindex="-1">Distribuidor</button></div>
-      
-      <div class="panel seg-panel" role="tabpanel" id="p-mercado" aria-labelledby="s-mercado">
-        <div class="seg-photo" style="background-image:url(./mercado.svg)"><img src="mercado.jpg" alt="Vendedora atendiendo su puesto en un mercado peruano" loading="lazy" onerror="this.remove()"></div>
-        <div>
-          <h3>Para el puesto que no para en todo el día</h3>
-          <p class="quote">Te suena: la cola esperando, el Yape llegando y la boleta pendiente para la noche.</p>
-          <ul class="pain"><li><i>1</i><div><b>Boleta mientras atiendes</b><span>Reenvía la captura y sigue vendiendo. La boleta sale en menos de un minuto.</span></div></li><li><i>2</i><div><b>Por kilo, caja o unidad</b><span>Merqa entiende “10 kilos de ají” o “2 cajas de sillao”.</span></div></li><li><i>3</i><div><b>Sabes qué reponer</b><span>Te avisa cuando un producto se está acabando, antes de ir al mayorista.</span></div></li></ul>
-        </div>
-      </div>
-      <div class="panel seg-panel" role="tabpanel" id="p-bodega" aria-labelledby="s-bodega" hidden>
-        <div class="seg-photo" style="background-image:url(./bodega.svg)"><img src="bodega.jpg" alt="Dueña de una bodega detrás de su mostrador" loading="lazy" onerror="this.remove()"></div>
-        <div>
-          <h3>Para la bodega de muchas ventas pequeñas</h3>
-          <p class="quote">Te suena: decenas de Yapes de S/ 5 y S/ 10 al día que nadie quiere boletear uno por uno.</p>
-          <ul class="pain"><li><i>1</i><div><b>Ningún Yape sin boleta</b><span>Te muestra qué pagos del día todavía no tienen boleta.</span></div></li><li><i>2</i><div><b>Efectivo en un mensaje</b><span>Escribe “efectivo 12: 2 gaseosas” y listo.</span></div></li><li><i>3</i><div><b>Cierre del día claro</b><span>Cuánto vendiste, por Yape y en efectivo, sin sacar cuentas.</span></div></li></ul>
-        </div>
-      </div>
-      <div class="panel seg-panel" role="tabpanel" id="p-minimarket" aria-labelledby="s-minimarket" hidden>
-        <div class="seg-photo" style="background-image:url(./minimarket.svg)"><img src="minimarket.jpg" alt="Dueño de un minimarket entre sus estantes" loading="lazy" onerror="this.remove()"></div>
-        <div>
-          <h3>Para el minimarket que creció y necesita orden</h3>
-          <p class="quote">Te suena: cientos de productos, varios trabajadores y la duda de cuánto stock tienes de verdad.</p>
-          <ul class="pain"><li><i>1</i><div><b>Catálogo con precios e IGV</b><span>Cada producto con su precio, su unidad y si lleva IGV o no.</span></div></li><li><i>2</i><div><b>Stock que se actualiza solo</b><span>Las facturas de compra suman y las boletas restan.</span></div></li><li><i>3</i><div><b>Sin sistema caro</b><span>Funciona con tu WhatsApp y tu sistema de facturación actual.</span></div></li></ul>
-        </div>
-      </div>
-      <div class="panel seg-panel" role="tabpanel" id="p-mayorista" aria-labelledby="s-mayorista" hidden>
-        <div class="seg-photo" style="background-image:url(./mayorista.svg)"><img src="mayorista.jpg" alt="Almacén de un distribuidor con sacos y cajas" loading="lazy" onerror="this.remove()"></div>
-        <div>
-          <h3>Para el distribuidor que vende por volumen</h3>
-          <p class="quote">Te suena: ventas grandes, compras grandes y un contador que pide todo ordenado a fin de mes.</p>
-          <ul class="pain"><li><i>1</i><div><b>Compras y ventas conectadas</b><span>Sube la foto de la factura de compra y entra al inventario.</span></div></li><li><i>2</i><div><b>Reporte de IGV estimado</b><span>Ventas gravadas y exoneradas separadas, mes a mes.</span></div></li><li><i>3</i><div><b>Valor de tu mercadería</b><span>Cuánto vale lo que tienes en el almacén, a precio de costo.</span></div></li></ul>
-        </div>
-      </div>
+      <p class="lede">Cada negocio vende distinto. Elige el tuyo y mira cómo Merqa te ayuda.</p>
     </div>
-  </section>
-
-  <section class="svc" id="servicios" data-tabs-section>
-    <div class="wrap">
-      <h2>Todo lo que tu negocio necesita, conectado</h2>
-      <p class="lede">Lo que vendes por WhatsApp descuenta tu inventario, usa los precios de tu catálogo y aparece en el reporte del mes. Un solo dato, en todas partes.</p>
-      <div class="svc-tabs" role="tablist" aria-label="Servicios de Merqa">
-        <button class="tab" role="tab" id="t-boletas" aria-controls="v-boletas" aria-selected="true" tabindex="0">Boletas por WhatsApp</button>
-        <button class="tab" role="tab" id="t-inventario" aria-controls="v-inventario" aria-selected="false" tabindex="-1">Inventario</button>
-        <button class="tab" role="tab" id="t-catalogo" aria-controls="v-catalogo" aria-selected="false" tabindex="-1">Catálogo</button>
-        <button class="tab" role="tab" id="t-reportes" aria-controls="v-reportes" aria-selected="false" tabindex="-1">Reportes e impuestos</button>
-        <button class="tab" role="tab" id="t-pronto" aria-controls="v-pronto" aria-selected="false" tabindex="-1">Lo que viene <span class="soon">Pronto</span></button>
-      </div>
-
-      <div class="panel svc-panel" role="tabpanel" id="v-boletas" aria-labelledby="t-boletas">
-        <div>
-          <h3>La boleta sale mientras atiendes</h3>
-          <p>Reenvía la captura del pago o escribe el monto si fue en efectivo. Merqa lee el monto y el número de operación, arma la boleta con tus productos y tú solo confirmas.</p>
-          <ul class="ticks">
-            <li>Lee capturas de Yape y Plin</li>
-            <li>Entiende mensajes de texto y audios</li>
-            <li>PDF listo para mandar a tu cliente</li>
-            <li>Siempre ves el borrador antes de que vaya a SUNAT</li>
-          </ul>
+    <div class="seg-tabs" role="tablist" aria-label="Tipo de negocio" data-event="segment_select"><button class="seg-tab c-mercados" role="tab" id="t-mercados" aria-controls="p-mercados" aria-selected="true" tabindex="0"><i></i>Puestos de mercado</button><button class="seg-tab c-bodegas" role="tab" id="t-bodegas" aria-controls="p-bodegas" aria-selected="false" tabindex="-1"><i></i>Bodegas</button><button class="seg-tab c-minimarkets" role="tab" id="t-minimarkets" aria-controls="p-minimarkets" aria-selected="false" tabindex="-1"><i></i>Minimarkets</button><button class="seg-tab c-mayoristas" role="tab" id="t-mayoristas" aria-controls="p-mayoristas" aria-selected="false" tabindex="-1"><i></i>Mayoristas</button><button class="seg-tab c-distribuidores" role="tab" id="t-distribuidores" aria-controls="p-distribuidores" aria-selected="false" tabindex="-1"><i></i>Distribuidores</button><button class="seg-tab c-contadores" role="tab" id="t-contadores" aria-controls="p-contadores" aria-selected="false" tabindex="-1"><i></i>Contadores</button></div>
+    <div class="seg-panel c-mercados" role="tabpanel" id="p-mercados" aria-labelledby="t-mercados">
+        <figure class="ph c-mercados" style="margin:0"><div class="fb" aria-hidden="true"><div class="ui c-mercados"><div class="ui-h"><b><i></i>Venta por kilo</b><span>Yape</span></div><div class="ui-b"><div class="ui-r"><span>Lenteja · 3 kg</span><b>S/ 21.00</b></div><div class="ui-r"><span>Arroz extra · 1 saco</span><b>S/ 185.00</b></div><div class="ui-r"><span>Total</span><b>S/ 206.00</b></div></div></div></div><img src="foto-mercados.jpg" alt="Comerciante peruana atendiendo su puesto de arroz y menestras" loading="lazy" decoding="async" onerror="this.remove()"><div class="ph-grad"></div><div class="ph-cap">Puestos de mercado</div></figure>
+        <div class="seg-copy">
+          <h3>Tu puesto no para. Merqa tampoco.</h3>
+          <p class="lede">Controla tus ventas por kilo, saco o unidad y mantén tu mercadería organizada sin dejar de atender.</p>
+          <ul class="benefits"><li><div><b>Ventas por kilo, saco o unidad</b><span>Escribe o di "10 kilos de lenteja" y queda registrado.</span></div></li><li><div><b>Tu stock al día</b><span>Sabes cuántos sacos te quedan antes de ir al mayorista.</span></div></li><li><div><b>Boleta en el momento</b><span>Con tu sistema de facturación, sin hacerlas en la noche.</span></div></li></ul>
+          <p class="op-ex"><b>Ejemplo:</b> Rosa vende 3 kg de lenteja y 1 saco de arroz por Yape. Manda la captura, Merqa registra la venta, descuenta el stock y prepara la boleta.</p>
+          <div class="reco"><a href="producto-ventas.html" class="c-ventas">Gestión de ventas</a><a href="producto-inventario.html" class="c-inventario">Inventario</a><a href="producto-comprobantes.html" class="c-comprobantes">Boletas y comprobantes</a></div>
+          <div class="row-ctas"><a class="btn btn-acc" href="solucion-mercados.html">Merqa para puestos de mercado</a><a class="btn btn-line" href="#probar" data-track="cta_click">Empieza gratis</a></div>
         </div>
-        <div class="screen" data-demo="chat" aria-label="Ejemplo de conversación con Merqa">
-          <div class="top"><i></i><i></i><i></i><span>WhatsApp · Merqa</span></div>
-          <div class="wa">
-            <div class="m me cap"><small>Pago recibido</small><b>S/ 155.00</b><small>Op. 41207733</small></div>
-            <div class="m">Recibí <b>S/ 155.00</b>. ¿Qué se llevó?</div>
-            <div class="m me">10 kilos ají causa y 10 de ajo pelado</div>
-            <div class="m" style="width:290px"><div class="row"><span>10 kg Ají causa</span><span>65.00</span></div><div class="row"><span>10 kg Ajo pelado</span><span>90.00</span></div><div class="row tot"><span>Total</span><span>S/ 155.00</span></div><div class="act"><span class="go">Emitir boleta</span><span>Corregir</span></div></div>
-            <div class="m"><b style="color:#157A4B">✓ Boleta BM02-00000124 aceptada.</b> Aquí está el PDF para tu cliente.</div>
+      </div><div class="seg-panel c-bodegas" role="tabpanel" id="p-bodegas" aria-labelledby="t-bodegas" hidden>
+        <figure class="ph c-bodegas" style="margin:0"><div class="fb" aria-hidden="true"><div class="ui c-bodegas"><div class="ui-h"><b><i></i>Ventas de hoy</b><span>38 ventas</span></div><div class="ui-b"><div class="ui-r"><span>Yape S/ 8.50</span><span class="pill ok">Registrada</span></div><div class="ui-r"><span>Efectivo S/ 12.00</span><span class="pill ok">Registrada</span></div><div class="ui-r"><span>Yape S/ 4.50</span><span class="pill warn">Sin boleta</span></div></div></div></div><img src="foto-bodegas.jpg" alt="Dueño de bodega usando su celular detrás del mostrador" loading="lazy" decoding="async" onerror="this.remove()"><div class="ph-grad"></div><div class="ph-cap">Bodegas</div></figure>
+        <div class="seg-copy">
+          <h3>Cada producto cuenta. Cada venta también.</h3>
+          <p class="lede">Mantén tu inventario organizado y conoce cómo va tu bodega, venta por venta.</p>
+          <ul class="benefits"><li><div><b>Muchas ventas pequeñas, en orden</b><span>Yapes de S/ 5 y S/ 10 registrados sin esfuerzo.</span></div></li><li><div><b>Ningún pago sin registrar</b><span>Ves qué ventas del día no tienen comprobante.</span></div></li><li><div><b>Cierre del día claro</b><span>Cuánto vendiste por Yape y en efectivo.</span></div></li></ul>
+          <p class="op-ex"><b>Ejemplo:</b> Carlos vende 2 gaseosas y un pan por S/ 12 en efectivo. Escribe "efectivo 12: 2 gaseosas, pan" y listo.</p>
+          <div class="reco"><a href="producto-ventas.html" class="c-ventas">Gestión de ventas</a><a href="producto-catalogo.html" class="c-catalogo">Catálogo</a><a href="producto-reportes.html" class="c-reportes">Reportes</a></div>
+          <div class="row-ctas"><a class="btn btn-acc" href="solucion-bodegas.html">Merqa para bodegas</a><a class="btn btn-line" href="#probar" data-track="cta_click">Empieza gratis</a></div>
+        </div>
+      </div><div class="seg-panel c-minimarkets" role="tabpanel" id="p-minimarkets" aria-labelledby="t-minimarkets" hidden>
+        <figure class="ph c-minimarkets" style="margin:0"><div class="fb" aria-hidden="true"><div class="ui c-minimarkets"><div class="ui-h"><b><i></i>Inventario</b><span>312 productos</span></div><div class="ui-b"><div class="ui-r"><span>Aceite Primor 1 L</span><b>36 und</b></div><div class="ui-r"><span>Leche Gloria</span><b>120 und</b></div><div class="ui-r"><span>Arroz Costeño 5 kg</span><span class="pill warn">4 bolsas</span></div></div></div></div><img src="foto-minimarkets.jpg" alt="Administradora de minimarket organizando productos en los estantes" loading="lazy" decoding="async" onerror="this.remove()"><div class="ph-grad"></div><div class="ph-cap">Minimarkets</div></figure>
+        <div class="seg-copy">
+          <h3>Más productos. Menos desorden.</h3>
+          <p class="lede">Cientos de productos, varios trabajadores y un stock que por fin cuadra.</p>
+          <ul class="benefits"><li><div><b>Catálogo completo</b><span>Precio, unidad y tipo de impuesto de cada producto.</span></div></li><li><div><b>Stock que se mueve solo</b><span>Las facturas de compra suman, las ventas restan.</span></div></li><li><div><b>Valor de tu mercadería</b><span>Cuánto tienes invertido en tu tienda.</span></div></li></ul>
+          <p class="op-ex"><b>Ejemplo:</b> Ana registra la factura de su proveedor con una foto. Los 40 productos entran al inventario.</p>
+          <div class="reco"><a href="producto-catalogo.html" class="c-catalogo">Catálogo</a><a href="producto-inventario.html" class="c-inventario">Inventario</a><a href="producto-reportes.html" class="c-reportes">Reportes</a></div>
+          <div class="row-ctas"><a class="btn btn-acc" href="solucion-minimarkets.html">Merqa para minimarkets</a><a class="btn btn-line" href="#probar" data-track="cta_click">Empieza gratis</a></div>
+        </div>
+      </div><div class="seg-panel c-mayoristas" role="tabpanel" id="p-mayoristas" aria-labelledby="t-mayoristas" hidden>
+        <figure class="ph c-mayoristas" style="margin:0"><div class="fb" aria-hidden="true"><div class="ui c-mayoristas"><div class="ui-h"><b><i></i>Factura de compra</b><span>F001-004512</span></div><div class="ui-b"><div class="ui-r"><span>Arroz extra · 120 sacos</span><b>S/ 18,600</b></div><div class="ui-r"><span>Stock</span><b>14 → 134 sacos</b></div></div></div></div><img src="foto-mayoristas.jpg" alt="Comerciante mayorista revisando sacos de mercadería" loading="lazy" decoding="async" onerror="this.remove()"><div class="ph-grad"></div><div class="ph-cap">Mayoristas</div></figure>
+        <div class="seg-copy">
+          <h3>Vendes por volumen. Controla por volumen.</h3>
+          <p class="lede">Sacos, cajas y pedidos grandes con márgenes claros y compras ordenadas.</p>
+          <ul class="benefits"><li><div><b>Compras y ventas conectadas</b><span>Cada factura de compra entra al inventario.</span></div></li><li><div><b>Margen por producto</b><span>Sabes cuánto ganas en cada saco.</span></div></li><li><div><b>Mes ordenado</b><span>Ventas gravadas y exoneradas separadas.</span></div></li></ul>
+          <p class="op-ex"><b>Ejemplo:</b> Jorge recibe 120 sacos de arroz. Sube la factura y el stock se actualiza antes de vender el primero.</p>
+          <div class="reco"><a href="producto-inventario.html" class="c-inventario">Inventario</a><a href="producto-reportes.html" class="c-reportes">Reportes</a><a href="producto-tributario.html" class="c-tributario">Información tributaria</a></div>
+          <div class="row-ctas"><a class="btn btn-acc" href="solucion-mayoristas.html">Merqa para mayoristas</a><a class="btn btn-line" href="#probar" data-track="cta_click">Empieza gratis</a></div>
+        </div>
+      </div><div class="seg-panel c-distribuidores" role="tabpanel" id="p-distribuidores" aria-labelledby="t-distribuidores" hidden>
+        <figure class="ph c-distribuidores" style="margin:0"><div class="fb" aria-hidden="true"><div class="ui c-distribuidores"><div class="ui-h"><b><i></i>Despachos</b><span>hoy</span></div><div class="ui-b"><div class="ui-r"><span>Bodega San José · 10 cj</span><span class="pill ok">Entregado</span></div><div class="ui-r"><span>Minimarket Ana · 12 cj</span><span class="pill ok">Entregado</span></div><div class="ui-r"><span>Bodega Lupita · 8 cj</span><span class="pill warn">En ruta</span></div></div></div></div><img src="foto-distribuidores.jpg" alt="Distribuidor revisando cajas de mercadería en su almacén" loading="lazy" decoding="async" onerror="this.remove()"><div class="ph-grad"></div><div class="ph-cap">Distribuidores</div></figure>
+        <div class="seg-copy">
+          <h3>Entradas, salidas y clientes bajo control.</h3>
+          <p class="lede">Lo que llega, lo que sale y lo que te deben, en un solo lugar.</p>
+          <ul class="benefits"><li><div><b>Movimiento de mercadería</b><span>Entradas y salidas por producto.</span></div></li><li><div><b>Ventas por cliente</b><span>Quién te compra más y cada cuánto.</span></div></li><li><div><b>Reportes para decidir</b><span>Qué productos rotan y cuáles se quedan.</span></div></li></ul>
+          <p class="op-ex"><b>Ejemplo:</b> Luis despacha 30 cajas a tres bodegas. Las ventas quedan registradas y el almacén se actualiza.</p>
+          <div class="reco"><a href="producto-inventario.html" class="c-inventario">Inventario</a><a href="producto-ventas.html" class="c-ventas">Gestión de ventas</a><a href="producto-reportes.html" class="c-reportes">Reportes</a></div>
+          <div class="row-ctas"><a class="btn btn-acc" href="solucion-distribuidores.html">Merqa para distribuidores</a><a class="btn btn-line" href="#probar" data-track="cta_click">Empieza gratis</a></div>
+        </div>
+      </div><div class="seg-panel c-contadores" role="tabpanel" id="p-contadores" aria-labelledby="t-contadores" hidden>
+        <figure class="ph c-contadores" style="margin:0"><div class="fb" aria-hidden="true"><div class="ui c-contadores"><div class="ui-h"><b><i></i>Cliente: Comercial Rosa</b><span>noviembre</span></div><div class="ui-b"><div class="ui-r"><span>Boletas del mes</span><b>650</b></div><div class="ui-r"><span>Ventas gravadas</span><b>S/ 12,480</b></div><div class="ui-r"><span>Ventas exoneradas</span><b>S/ 6,215</b></div></div></div></div><img src="foto-contadores.jpg" alt="Contador revisando un reporte de ventas en su laptop" loading="lazy" decoding="async" onerror="this.remove()"><div class="ph-grad"></div><div class="ph-cap">Contadores</div></figure>
+        <div class="seg-copy">
+          <h3>Tus clientes ordenados antes del cierre.</h3>
+          <p class="lede">Recibe ventas, comprobantes y compras de tus clientes comerciantes en un Excel limpio.</p>
+          <ul class="benefits"><li><div><b>Información en un solo archivo</b><span>Ventas, comprobantes y compras del mes.</span></div></li><li><div><b>Clasificación clara</b><span>Gravado y exonerado separado por producto.</span></div></li><li><div><b>Menos persecución</b><span>Tus clientes llegan con la información lista.</span></div></li></ul>
+          <p class="op-ex"><b>Ejemplo:</b> Una contadora recibe el Excel del mes de su cliente con 650 boletas y 38 facturas de compra ya ordenadas.</p>
+          <div class="reco"><a href="producto-tributario.html" class="c-tributario">Información tributaria</a><a href="producto-reportes.html" class="c-reportes">Reportes</a><a href="producto-comprobantes.html" class="c-comprobantes">Boletas y comprobantes</a></div>
+          <div class="row-ctas"><a class="btn btn-acc" href="solucion-contadores.html">Merqa para contadores</a><a class="btn btn-line" href="#probar" data-track="cta_click">Empieza gratis</a></div>
+        </div>
+      </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker c-ventas">Vende con más tranquilidad</span>
+      <h2>Menos papeleo. Más tiempo para vender.</h2>
+      <p class="lede">Lo que hoy haces en la noche, con cuadernos y calculadora, Merqa lo va ordenando mientras atiendes.</p>
+    </div>
+    <div class="ba rv">
+      <div class="before"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#9A6B50" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>Así se trabaja hoy</h3><ul><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B50" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><div><b>El cuaderno al final del día</b><span>Sumar ventas a mano, con el cansancio encima.</span></div></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B50" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><div><b>Buscar comprobantes</b><span>Capturas, papeles y boletas en lugares distintos.</span></div></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B50" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><div><b>Contar mercadería a ojo</b><span>No saber cuánto queda hasta que se acaba.</span></div></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#9A6B50" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><div><b>La carrera del fin de mes</b><span>Juntar todo para el contador a última hora.</span></div></li></ul></div>
+      <div class="after"><h3><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg>Con Merqa</h3><ul><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><div><b>Ventas registradas al momento</b><span>Desde el mismo WhatsApp donde te llegan los pagos.</span></div></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><div><b>Todo en un solo lugar</b><span>Cada venta con su comprobante y su forma de pago.</span></div></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><div><b>Stock que se actualiza</b><span>Compras y ventas mueven tu inventario.</span></div></li><li><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><div><b>El mes ya ordenado</b><span>Un Excel listo para revisar con tu contador.</span></div></li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec demo-sec" id="demo">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">Pruébalo aquí mismo</span>
+      <h2>Entiende Merqa en un minuto.</h2>
+      <p class="lede">Registra una venta de prueba y mira cómo se mueven el inventario, el reporte y la información del mes. Sin registrarte.</p>
+    </div>
+    <div class="demo-box rv" data-demo-app>
+      <div class="demo-nav" role="tablist" aria-orientation="vertical" aria-label="Demo de Merqa" data-event="demo_tab"><p>Demo con datos ficticios</p><button class="dn c-ventas" role="tab" id="dt-venta" aria-controls="dv-venta" aria-selected="true" tabindex="0"><i></i>Registrar venta</button><button class="dn c-inventario" role="tab" id="dt-inv" aria-controls="dv-inv" aria-selected="false" tabindex="-1"><i></i>Inventario</button><button class="dn c-catalogo" role="tab" id="dt-cat" aria-controls="dv-cat" aria-selected="false" tabindex="-1"><i></i>Catálogo</button><button class="dn c-reportes" role="tab" id="dt-rep" aria-controls="dv-rep" aria-selected="false" tabindex="-1"><i></i>Reportes</button><button class="dn c-tributario" role="tab" id="dt-trib" aria-controls="dv-trib" aria-selected="false" tabindex="-1"><i></i>Información tributaria</button></div>
+      <div class="demo-view c-ventas" role="tabpanel" id="dv-venta" aria-labelledby="dt-venta">
+        <div class="dv-h"><h3>Registrar una venta</h3><span class="demo-tag">Demostración: no se emite ningún comprobante</span></div>
+        <div class="dv-grid">
+          <form data-d="form" style="display:grid;gap:14px;align-content:start">
+            <label class="field">Producto<select name="prod"><option value="aji">Ají causa · S/ 6.50 kg</option><option value="ajo">Ajo pelado · S/ 9.00 kg</option><option value="com">Comino molido · S/ 12.00 kg</option><option value="may">Mayonesa x12 · S/ 148.00 caja</option><option value="sil">Sillao x12 · S/ 96.00 caja</option><option value="caf">Café Altomayo · S/ 16.00 und</option></select></label>
+            <label class="field">Cantidad<input name="qty" type="number" min="1" max="999" step="1" value="2" inputmode="numeric"></label>
+            <label class="field">Forma de pago<select name="pago"><option>Yape</option><option>Efectivo</option><option>Plin</option><option>Tarjeta</option></select></label>
+            <button class="btn btn-acc" type="submit">Registrar venta</button>
+            <p data-d="msg" role="status" style="font-size:14px;color:var(--muted)"></p>
+          </form>
+          <div style="display:grid;gap:14px;align-content:start">
+            <div class="kpis"><div class="kpi"><small>Vendido hoy</small><b data-d="total">S/ 0.00</b></div><div class="kpi"><small>Ventas</small><b data-d="count">0</b></div><div class="kpi"><small>Ticket promedio</small><b data-d="avg">S/ 0.00</b></div></div>
+            <div class="ui"><div class="ui-h"><b><i></i>Ventas de la semana</b><span>se actualiza</span></div><div class="ui-b"><svg class="chart-svg" data-d="chart" viewBox="0 0 520 170" preserveAspectRatio="none" aria-label="Gráfico de ventas de la semana"><path class="ar"/><path class="ln"/><g class="lb"></g></svg></div></div>
           </div>
         </div>
+        <div class="ui" style="margin-top:16px"><div class="ui-h"><b><i></i>Registro de ventas</b><span>hoy</span></div><div class="ui-b log"><table class="xl"><thead><tr><th>Hora</th><th>Detalle</th><th>Pago</th><th class="n">S/</th></tr></thead><tbody data-d="log"></tbody></table></div></div>
       </div>
-
-      <div class="panel svc-panel" role="tabpanel" id="v-inventario" aria-labelledby="t-inventario" hidden>
-        <div>
-          <h3>Sabes cuánto tienes sin ir a contar</h3>
-          <p>Cada boleta descuenta lo que vendiste. Cada factura de compra suma lo que llegó. Tu stock se mueve solo, por kilo, caja o unidad.</p>
-          <ul class="ticks">
-            <li>Aviso cuando algo se está acabando</li>
-            <li>Valor de tu mercadería a precio de costo</li>
-            <li>Sube la foto de la factura de compra y entra sola</li>
-            <li>Un conteo cada cierto tiempo lo deja exacto</li>
-          </ul>
-        </div>
-        <div class="screen" data-demo="stock" aria-label="Ejemplo de inventario que baja con cada venta">
-          <div class="top"><i></i><i></i><i></i><span>Inventario · hoy</span></div>
-          <div class="body">
-            <table class="inv">
-              <thead><tr><th>Producto</th><th style="width:45%">Stock</th><th style="text-align:right">Quedan</th></tr></thead>
-              <tbody>
-                <tr><td>Ají causa</td><td><span class="tr"><i data-from="96" data-to="76"></i></span></td><td class="n" data-from="48" data-to="38" data-u="kg">48 kg</td></tr>
-                <tr><td>Mayonesa Mabel</td><td><span class="tr"><i data-from="64" data-to="58"></i></span></td><td class="n" data-from="16" data-to="14" data-u="cj">16 cj</td></tr>
-                <tr><td>Café Altomayo</td><td><span class="tr"><i data-from="80" data-to="74"></i></span></td><td class="n" data-from="44" data-to="40" data-u="und">44 und</td></tr>
-                <tr class="low"><td>Sillao <span class="badge">Poco</span></td><td><span class="tr"><i data-from="30" data-to="12"></i></span></td><td class="n" data-from="5" data-to="2" data-u="cj">5 cj</td></tr>
-                <tr class="low"><td>Ajo pelado <span class="badge">Poco</span></td><td><span class="tr"><i data-from="48" data-to="18"></i></span></td><td class="n" data-from="16" data-to="6" data-u="kg">16 kg</td></tr>
-              </tbody>
-            </table>
-            <div class="alert"><i>!</i>Sillao y ajo pelado se están acabando. ¿Los agregas al pedido?</div>
-          </div>
-        </div>
+      <div class="demo-view c-inventario" role="tabpanel" id="dv-inv" aria-labelledby="dt-inv" hidden>
+        <div class="dv-h"><h3>Inventario</h3><span class="demo-tag">Baja con cada venta que registras</span></div>
+        <div class="kpis" style="grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:14px"><div class="kpi"><small>Valor de tu mercadería (a costo)</small><b data-d="valor">S/ 0</b></div><div class="kpi"><small>Ventas registradas</small><b data-d="count">0</b></div></div>
+        <table class="xl"><thead><tr><th>Producto</th><th class="n">Quedan</th><th>Estado</th><th class="n">Valor</th></tr></thead><tbody data-d="inv"></tbody></table>
       </div>
-
-      <div class="panel svc-panel" role="tabpanel" id="v-catalogo" aria-labelledby="t-catalogo" hidden>
-        <div>
-          <h3>Tus productos y precios, siempre a la mano</h3>
-          <p>Armamos tu catálogo contigo una sola vez. Desde ahí, Merqa reconoce cada producto cuando lo nombras y pone el precio y el IGV correctos en la boleta.</p>
-          <ul class="ticks">
-            <li>Precio por kilo, caja o unidad</li>
-            <li>Con IGV o exonerado, producto por producto</li>
-            <li>Reconoce cómo tú llamas a tus productos</li>
-            <li>Cambias un precio con un mensaje</li>
-          </ul>
-        </div>
-        <div class="screen" data-demo="catalog" aria-label="Ejemplo de catálogo de productos">
-          <div class="top"><i></i><i></i><i></i><span>Catálogo · 200 productos</span></div>
-          <div class="body">
-            <div class="cat-search"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#4A6267" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>Buscar producto</div>
-            <div class="cat-grid">
-              <div class="prod"><span class="pic" style="background:#FFE8D6">🌶️</span><b>Ají causa primera</b><small>por kilo</small><span class="pr">S/ 6.50</span><span class="tg ex">Sin IGV</span></div>
-              <div class="prod"><span class="pic" style="background:#F3EBDD">🧄</span><b>Ajo pelado</b><small>por kilo</small><span class="pr">S/ 9.00</span><span class="tg ex">Sin IGV</span></div>
-              <div class="prod"><span class="pic" style="background:#FFF4D6">🥫</span><b>Mayonesa Mabel</b><small>caja x12</small><span class="pr">S/ 148.00</span><span class="tg">Con IGV</span></div>
-              <div class="prod"><span class="pic" style="background:#E6F3F5">🍶</span><b>Sillao San Jan</b><small>caja x12</small><span class="pr">S/ 96.00</span><span class="tg">Con IGV</span></div>
-              <div class="prod"><span class="pic" style="background:#EEE6DD">☕</span><b>Café Altomayo</b><small>unidad</small><span class="pr">S/ 16.00</span><span class="tg">Con IGV</span></div>
-              <div class="prod"><span class="pic" style="background:#E7F5E9">🌿</span><b>Orégano seco</b><small>por kilo</small><span class="pr">S/ 22.00</span><span class="tg ex">Sin IGV</span></div>
-            </div>
-          </div>
-        </div>
+      <div class="demo-view c-catalogo" role="tabpanel" id="dv-cat" aria-labelledby="dt-cat" hidden>
+        <div class="dv-h"><h3>Catálogo</h3><span class="demo-tag">Toca una categoría</span></div>
+        <div class="cat-f" data-cat-filter="demo-cat" aria-label="Filtrar catálogo"><button aria-pressed="true" data-f="todo">Todo</button><button aria-pressed="false" data-f="verduras">Verduras</button><button aria-pressed="false" data-f="especias">Especias</button><button aria-pressed="false" data-f="abarrotes">Abarrotes</button></div><div class="cat-g" id="demo-cat"><div class="prod" data-c="verduras"><span class="pic">AC</span><b>Ají causa</b><small>por kg</small><span class="p">S/ 6.50</span></div><div class="prod" data-c="verduras"><span class="pic">AJ</span><b>Ajo pelado</b><small>por kg</small><span class="p">S/ 9.00</span></div><div class="prod" data-c="especias"><span class="pic">CM</span><b>Comino molido</b><small>por kg</small><span class="p">S/ 12.00</span></div><div class="prod" data-c="abarrotes"><span class="pic">MY</span><b>Mayonesa x12</b><small>por caja</small><span class="p">S/ 148.00</span></div><div class="prod" data-c="abarrotes"><span class="pic">SL</span><b>Sillao x12</b><small>por caja</small><span class="p">S/ 96.00</span></div><div class="prod" data-c="abarrotes"><span class="pic">CF</span><b>Café Altomayo</b><small>por und</small><span class="p">S/ 16.00</span></div></div>
       </div>
-
-      <div class="panel svc-panel" role="tabpanel" id="v-reportes" aria-labelledby="t-reportes" hidden>
-        <div>
-          <h3>Tu contador recibe todo ordenado</h3>
-          <p>Cada mes, un Excel con tus ventas con y sin IGV, tus compras y el IGV estimado. Tu contador lo revisa y declara; tú dejas de juntar papeles.</p>
-          <ul class="ticks">
-            <li>Ventas por día, por forma de pago y por producto</li>
-            <li>Ventas gravadas y exoneradas separadas</li>
-            <li>IGV estimado del mes para planificar</li>
-            <li>Estimados para revisar con tu contador, no reemplaza su trabajo</li>
-          </ul>
-        </div>
-        <div class="screen" data-demo="report" aria-label="Ejemplo de reporte mensual con tabla y gráfico">
-          <div class="top"><i></i><i></i><i></i><span>reporte-noviembre.xlsx</span></div>
-          <div class="body">
-            <div class="kpis">
-              <div class="kpi"><small>Ventas del mes</small><b>S/ <span data-n="18695">0</span></b></div>
-              <div class="kpi"><small>Compras del mes</small><b>S/ <span data-n="11240">0</span></b></div>
-              <div class="kpi"><small>IGV por pagar (est.)</small><b>S/ <span data-n="689.33">0</span></b></div>
-            </div>
-            <table class="xl">
-              <thead><tr><th class="col"></th><th>Concepto</th><th style="text-align:right">Soles</th><th class="hide-m" style="text-align:right">Boletas</th></tr></thead>
-              <tbody>
-                <tr><td class="col">2</td><td>Ventas gravadas (con IGV)</td><td class="r" data-n="12480">0</td><td class="r hide-m">412</td></tr>
-                <tr><td class="col">3</td><td>Ventas exoneradas</td><td class="r" data-n="6215">0</td><td class="r hide-m">238</td></tr>
-                <tr><td class="col">4</td><td>IGV de ventas</td><td class="r" data-n="1903.73">0</td><td class="r hide-m"></td></tr>
-                <tr><td class="col">5</td><td>IGV de compras</td><td class="r" data-n="1214.40">0</td><td class="r hide-m"></td></tr>
-                <tr class="hl"><td class="col">6</td><td>IGV por pagar (estimado)</td><td class="r" data-n="689.33">0</td><td class="r hide-m"></td></tr>
-              </tbody>
-            </table>
-            <div class="chart" aria-hidden="true"><div><i data-h="42"></i></div><div><i data-h="55"></i></div><div><i data-h="48"></i></div><div><i data-h="66"></i></div><div><i data-h="58"></i></div><div><i data-h="92"></i></div><div><i data-h="100"></i></div></div>
-            <div class="chart-x" aria-hidden="true"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div>
-          </div>
-        </div>
+      <div class="demo-view c-reportes" role="tabpanel" id="dv-rep" aria-labelledby="dt-rep" hidden>
+        <div class="dv-h"><h3>Reporte del día</h3><span class="demo-tag">Así se ve tu Excel</span></div>
+        <table class="xl"><thead><tr><th>Producto</th><th>Tipo</th><th class="n">Vendido S/</th></tr></thead><tbody data-d="rep"></tbody></table>
       </div>
-
-      <div class="panel svc-panel" role="tabpanel" id="v-pronto" aria-labelledby="t-pronto" hidden>
-        <div>
-          <h3>Lo que estamos construyendo</h3>
-          <p>Merqa crece con lo que nos piden los negocios del piloto. Esto es lo próximo.</p>
-          <ul class="ticks">
-            <li>Gastos rápidos: anota un gasto con un mensaje</li>
-            <li>Fiado: quién te debe y cuánto</li>
-            <li>Panel web para ver todo desde la compu</li>
-            <li>Más sistemas de facturación, como Nubefact</li>
-          </ul>
-        </div>
-        <div class="screen" aria-hidden="true">
-          <div class="top"><i></i><i></i><i></i><span>Merqa · próximamente</span></div>
-          <div class="wa">
-            <div class="m me show">gasto 25 bolsas</div>
-            <div class="m show">Anotado: <b>S/ 25.00</b> en bolsas. Gastos de hoy: S/ 61.00</div>
-            <div class="m me show">fiado doña Rosa 40</div>
-            <div class="m show">Doña Rosa te debe <b>S/ 40.00</b>. Te aviso el sábado.</div>
-          </div>
-        </div>
-      </div>
-      <p style="margin:22px 0 0;font-size:14px;color:var(--muted)">Montos y productos de ejemplo.</p>
-    </div>
-  </section>
-
-  <section id="como">
-    <div class="wrap">
-      <h2>Empiezas hoy, en tres pasos</h2>
-      <div class="steps">
-        <div class="step"><h3>Déjanos tu número</h3><p>Llenas el formulario en 30 segundos. Te escribimos por WhatsApp en menos de 24 horas.</p><span class="say">"Hola, soy de Merqa 👋"</span></div>
-        <div class="step"><h3>Armamos tu catálogo contigo</h3><p>Nos pasas tus productos y precios, y conectamos tu sistema de facturación. Tú no instalas nada.</p><span class="say">200 productos cargados</span></div>
-        <div class="step"><h3>Haces tu primera boleta</h3><p>Mandas la captura de una venta real y te acompañamos hasta que salga la boleta.</p><span class="say">✓ Primera boleta aceptada</span></div>
+      <div class="demo-view c-tributario" role="tabpanel" id="dv-trib" aria-labelledby="dt-trib" hidden>
+        <div class="dv-h"><h3>Información para tu contador</h3><span class="demo-tag">Estimado para revisar con tu contador</span></div>
+        <div class="kpis"><div class="kpi"><small>Ventas gravadas</small><b data-d="gr">S/ 0.00</b></div><div class="kpi"><small>Ventas exoneradas</small><b data-d="ex">S/ 0.00</b></div><div class="kpi"><small>IGV incluido (estimado)</small><b data-d="igv">S/ 0.00</b></div></div>
+        <p style="margin-top:16px;color:var(--muted);font-size:15px">Merqa separa tus ventas según cómo está configurado cada producto en tu catálogo. Tu contador revisa, ajusta y declara. Merqa no presenta declaraciones ni paga impuestos.</p>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="human" style="background:var(--mint-2)">
-    <div class="wrap">
-      <div class="hp-wrap">
-        <div class="human-photo" style="background-image:url(./bodega.svg)"><img src="equipo.jpg" alt="Persona del equipo de Merqa ayudando a una comerciante con su celular" loading="lazy" onerror="this.remove()"></div>
-        <div class="hp-note"><b>Una persona, no un robot</b>Te responde alguien del equipo, en español y con paciencia.</div>
+<section class="sec c-catalogo" id="calculadora">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker">Herramienta gratuita</span>
+      <h2>¿Cuánto ganas de verdad en cada producto?</h2>
+      <p class="lede">Escribe cuánto te cuesta y a cuánto lo vendes. Sin registrarte y sin dejar tus datos.</p>
+    </div>
+    <div class="calc rv" data-calc="margen">
+      <div class="calc-in">
+        <label class="field">¿Cuánto te cuesta? (S/)<input name="costo" type="number" inputmode="decimal" min="0" step="0.01" value="4.20"></label>
+        <label class="field">¿A cuánto lo vendes? (S/)<input name="precio" type="number" inputmode="decimal" min="0" step="0.01" value="6.50"></label>
+        <label class="field">¿Cuántos vendes al mes?<input name="cantidad" type="number" inputmode="numeric" min="0" step="1" value="300"></label>
+        <p class="note">Ejemplo: un kilo de ají causa. Cambia los números por los tuyos.</p>
       </div>
-      <div>
-        <h2>Tecnología nueva, trato de siempre</h2>
-        <p class="lede">Sabemos que cambiar de costumbre cuesta. Por eso no te dejamos solo con una aplicación: te acompañamos como lo haría un caserito de confianza.</p>
-        <ul class="promise">
-          <li><b>Activación guiada</b><span>Configuramos todo contigo por WhatsApp.</span></li>
-          <li><b>Tu catálogo listo</b><span>Subimos tus productos y precios contigo.</span></li>
-          <li><b>Tu contador, tranquilo</b><span>Recibe cada mes el Excel que necesita.</span></li>
-          <li><b>Respuesta rápida</b><span>Te contestamos en menos de 24 horas.</span></li>
-        </ul>
+      <div class="calc-out" aria-live="polite">
+        <small>Ganas por cada unidad</small>
+        <span class="big" data-o="ganancia">S/ 0.00</span>
+        <div class="sub"><div><small>Margen sobre la venta</small><b data-o="margen">0%</b></div><div><small>Ganancia al mes</small><b data-o="total">S/ 0</b></div></div>
+        <a class="btn btn-pri" href="herramientas.html" style="align-self:flex-start;margin-top:6px">Más herramientas gratis</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="trust rombos" id="seguridad">
-    <div class="wrap">
-      <h2>Tu negocio, bien cuidado</h2>
-      <p class="lede">Trabajamos con el sistema de facturación que ya usas. Tú decides siempre antes de que algo vaya a SUNAT.</p>
-      <div class="grid">
-        <div class="tcard"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span><b>Freno a capturas falsas</b><span>Antes de boletear el pago de un cliente, te pide confirmar que llegó a tu cuenta.</span></div>
-        <div class="tcard"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><b>Nunca tu clave SOL</b><span>Ni contraseñas ni datos de tarjeta. Nunca te los vamos a pedir.</span></div>
-        <div class="tcard"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7"/><path d="M16 16l2 2 4-4"/></svg></span><b>Nada sale sin tu "sí"</b><span>Cada boleta muestra un borrador y espera tu confirmación.</span></div>
-        <div class="tcard"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v12c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12c0 1.7 3.1 3 7 3s7-1.3 7-3"/></svg></span><b>Tus datos son tuyos</b><span>Guardados cifrados y usados solo para tu negocio, según la ley peruana de datos personales.</span></div>
+<section class="sec impact" id="impacto">
+  <div class="wrap">
+    <figure class="ph c-tributario" style="margin:0"><div class="fb" aria-hidden="true"><div class="ui c-tributario"><div class="ui-h"><b><i></i>Nuestro propósito</b><span></span></div><div class="ui-b"><div class="ui-r"><span>Acercar tecnología</span><b>al comercio de siempre</b></div><div class="ui-r"><span>Bajar barreras</span><b>con WhatsApp</b></div><div class="ui-r"><span>Ordenar</span><b>para crecer</b></div></div></div></div><img src="foto-familia.jpg" alt="Familia trabajando junta en su negocio" loading="lazy" decoding="async" onerror="this.remove()"><div class="ph-grad"></div><div class="ph-cap">Negocios familiares del Perú</div></figure>
+    <div class="rv">
+      <span class="kicker c-tributario">Nuestro impacto</span>
+      <h2>El futuro del comercio también nace en los mercados.</h2>
+      <p class="lede">Los mercados, bodegas y distribuidores mueven la economía del Perú todos los días. Merqa existe para que la tecnología llegue también a ellos, sin complicaciones y en su idioma.</p>
+      <div class="pillars">
+        <div class="c-ventas"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></i><div><b>Tecnología sin barreras</b><span>Si sabes usar WhatsApp, sabes usar Merqa.</span></div></div>
+        <div class="c-inventario"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></i><div><b>Orden que da tranquilidad</b><span>Ventas, stock y comprobantes en un solo lugar.</span></div></div>
+        <div class="c-reportes"><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#103E46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M6 20V12M11 20V8M16 20v-5M21 20V4"/></svg></i><div><b>Información para crecer</b><span>Saber qué vendes más es el primer paso para vender mejor.</span></div></div>
+      </div>
+      <p style="margin-top:22px;font-size:14px;color:var(--muted)">Publicaremos resultados del piloto cuando tengamos datos medidos y verificados.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="background:#fff">
+  <div class="wrap">
+    <div class="rv center">
+      <span class="kicker">Cómo empezar</span>
+      <h2>Empiezas hoy, en tres pasos.</h2>
+      <p class="lede">No instalas nada. Una persona del equipo te acompaña de principio a fin.</p>
+    </div>
+    <div class="steps">
+      <div class="step c-ventas rv"><span class="n">Cuéntanos sobre tu negocio</span><p>Llenas el formulario en 30 segundos: tu nombre, tu negocio y tu WhatsApp.</p><div class="ui"><div class="wa-h"><img src="isotipo.svg" alt=""><span>Merqa<small>cuenta de empresa</small></span></div><div class="wa"><div class="m">Hola Rosa, soy del equipo Merqa. ¿Qué vendes en tu puesto?</div></div></div></div>
+      <div class="step c-catalogo rv"><span class="n">Te acompañamos en la configuración</span><p>Cargamos tu catálogo contigo y conectamos tu sistema de facturación, si ya tienes uno.</p><div class="ui c-catalogo"><div class="ui-h"><b><i></i>Catálogo</b><span></span></div><div class="ui-b"><div class="ui-r"><span>Productos cargados</span><b>200</b></div><div class="ui-r"><span>Sistema</span><span class="pill ok">Mifact conectado</span></div></div></div></div>
+      <div class="step c-inventario rv"><span class="n">Empieza a organizar tu negocio</span><p>Registras tu primera venta real con nuestra ayuda. Desde ahí, todo se va ordenando.</p><div class="ui c-inventario"><div class="ui-h"><b><i></i>Primera venta</b><span></span></div><div class="ui-b"><div class="ui-r"><span>Total</span><b>S/ 42.00</b></div><div class="ui-r"><span>Estado</span><span class="pill ok">Registrada</span></div></div></div></div>
+    </div>
+    <div class="reqs rv">
+      <span style="display:grid;place-items:center;width:52px;height:52px;border-radius:16px;background:var(--cre)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#103E46" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg></span>
+      <div><b style="font:700 19px var(--h)">Lo que necesitas de verdad</b>
+        <ul style="margin-top:10px"><li>Un celular con WhatsApp</li><li>Tu RUC (persona natural o empresa)</li><li>Tu lista de productos y precios, como la tengas</li><li>Tu cuenta de Mifact, si ya emites comprobantes</li></ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section id="planes">
-    <div class="wrap center">
-      <h2>Un plan para cada negocio</h2>
-      <p class="lede">Estamos en piloto con negocios de Chiclayo. Los primeros negocios lo usan gratis.</p>
+<section class="sec trust">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker" style="color:var(--maiz)">Confianza</span>
+      <h2>Tu negocio, en buenas manos.</h2>
+      <p class="lede">Te contamos con claridad qué hacemos con tu información y qué no hace Merqa.</p>
     </div>
-    <div class="wrap">
-      <div class="plans">
-        <div class="plan">
-          <h3>Prueba</h3>
-          <span class="pr">Gratis en el piloto</span>
-          <ul><li>Boletas por WhatsApp</li><li>Resumen de ventas del día</li><li>Activación guiada</li></ul>
-          <a class="btn ghost-dark" href="#probar">Empezar gratis</a>
-        </div>
-        <div class="plan main">
-          <span class="flag">Recomendado</span>
-          <h3>Conecta</h3>
-          <span class="pr">Si ya tienes Mifact u otro sistema</span>
-          <ul><li>Todo lo de Prueba</li><li>Inventario y catálogo</li><li>Reporte mensual e IGV estimado</li><li>Aviso de pagos sin boleta</li></ul>
-          <a class="btn sun" href="#probar">Quiero Conecta</a>
-        </div>
-        <div class="plan">
-          <span class="soon-b">Muy pronto</span>
-          <h3>Todo incluido</h3>
-          <span class="pr">Si aún no tienes sistema</span>
-          <ul><li>Boletas electrónicas incluidas</li><li>Sin contratar otro proveedor</li><li>Todo lo de Conecta</li></ul>
-          <a class="btn ghost-dark" href="#probar">Avísame</a>
-        </div>
-      </div>
-      <div class="guarantee">
-        <i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0F2A30" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></i>
-        <div><b>Sin riesgo para ti</b><span>Sin tarjeta y sin contrato. Si no te sirve, lo dejas cuando quieras; tus boletas siguen guardadas en tu sistema de facturación. Publicaremos los precios antes de cobrar nada.</span></div>
-      </div>
-    </div>
-  </section>
+    <div class="tgrid rv"><div><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></i><b>Nunca tu clave SOL</b><span>Ni contraseñas ni datos de tarjeta. Nunca te los vamos a pedir.</span></div><div><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></i><b>Nada sale sin tu "sí"</b><span>Cada comprobante muestra un borrador y espera tu confirmación.</span></div><div><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></i><b>Freno a capturas falsas</b><span>Antes de registrar un pago de un cliente, confirmas que llegó a tu cuenta.</span></div><div><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></i><b>Tú decides qué ve tu contador</b><span>Solo compartimos tus reportes cuando tú lo pides.</span></div><div><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></svg></i><b>Comprobantes con tu proveedor</b><span>Tu sistema de facturación autorizado emite e informa a SUNAT.</span></div><div><i><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#EFBA34" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4a3 3 0 0 1 0 6M21 20c0-2.6-1.6-4.8-4-5.6"/></svg></i><b>Ayuda de una persona</b><span>Respuesta en menos de 24 horas en merqa.pe@gmail.com.</span></div></div>
+    <div class="row-ctas"><a class="btn btn-line-w" href="nos-importa.html">Lee cómo cuidamos tu información</a></div>
+  </div>
+</section>
 
-  <section class="story">
-    <div class="wrap">
-      <div>
-        <h2>Merqa nació en un puesto del Mercado Moshoqueque</h2>
-        <p>Mi madrina vende en Moshoqueque hace años. La vi terminar el día haciendo boletas a mano, una por una, con el cansancio encima. Merqa empezó como una forma de ayudarla a ella. Hoy queremos que cada comerciante del Perú venda tranquilo, con sus cuentas en orden.</p>
-        <p class="sig">Fundadora de Merqa</p>
-        <div class="ctas"><a class="btn teal" href="nosotros.html">Conoce nuestra historia</a></div>
-      </div>
-      <div class="ill" style="background-image:url(./mercado.svg)"><img src="historia.jpg" alt="El puesto donde nació Merqa, en el Mercado Moshoqueque" loading="lazy" onerror="this.remove()"></div>
+<section class="sec" id="planes">
+  <div class="wrap">
+    <div class="rv center">
+      <span class="kicker">Planes</span>
+      <h2>Un plan para cada etapa de tu negocio.</h2>
+      <p class="lede">Estamos en piloto. Los primeros negocios usan Merqa gratis mientras lo construimos juntos.</p>
     </div>
-  </section>
-
-  <section class="faq" id="preguntas">
-    <div class="wrap">
-      <div>
-        <h2>Preguntas frecuentes</h2>
-        <p class="lede">¿Otra duda? <a href="contacto.html">Escríbenos</a> y te respondemos.</p>
+    <div class="plans">
+      <div class="plan c-ventas rv">
+        <b style="font:800 26px var(--h)">Prueba</b>
+        <p class="who">Para empezar a ordenar tus ventas.</p>
+        <p class="price">Gratis<small>durante el piloto</small></p>
+        <ul><li>Ventas y boletas por WhatsApp</li><li>Catálogo de productos</li><li>Configuración guiada por una persona</li></ul>
+        <a class="btn btn-line" href="#probar" data-track="cta_click">Empezar gratis</a>
       </div>
-      <div>
-        <details><summary>¿Tengo que descargar una aplicación?</summary><p>No. Usas tu WhatsApp de siempre. Escribes al número de Merqa como le escribirías a cualquier contacto.</p></details>
-        <details><summary>¿Funciona con mi sistema de facturación?</summary><p>Hoy funciona con Mifact. Estamos sumando Nubefact y otros. Si no tienes sistema, te ayudamos a elegir el que más te conviene.</p></details>
-        <details><summary>¿Las boletas son válidas para SUNAT?</summary><p>Sí. Merqa envía la boleta a tu sistema de facturación electrónica (por ejemplo, Mifact), que es quien la emite y la informa a SUNAT, igual que si la hicieras a mano.</p></details>
-        <details><summary>¿Y si me equivoco en una boleta?</summary><p>Antes de emitir siempre ves el borrador y puedes corregirlo o cancelarlo. Si una boleta ya salió con un error, te ayudamos a corregirla como pide SUNAT.</p></details>
-        <details><summary>¿Cómo sabe Merqa cuánto stock tengo?</summary><p>Empieza con tu stock inicial. Luego cada factura de compra suma y cada boleta resta. Un conteo cada cierto tiempo lo deja exacto.</p></details>
-        <details><summary>¿Cuánto cuesta?</summary><p>Durante el piloto, los primeros negocios lo usan gratis. Publicaremos los precios de cada plan antes de cobrar nada.</p></details>
-        <details><summary>¿Mis datos están seguros?</summary><p>Tus datos se guardan cifrados y solo se usan para tu negocio. Nunca te pedimos clave SOL, contraseñas ni datos de tarjeta. Más detalles en nuestra <a href="privacidad.html">política de privacidad</a>.</p></details>
-        <details><summary>¿Mi contador puede usarlo?</summary><p>Sí. Cada mes recibe un Excel con tus ventas, compras e IGV estimado. Él sigue haciendo tu declaración; Merqa le ahorra el trabajo de juntar papeles.</p></details>
+      <div class="plan hl rv">
+        <span class="badge">Recomendado</span>
+        <b style="font:800 26px var(--h)">Conecta</b>
+        <p class="who">Si ya emites comprobantes con Mifact.</p>
+        <p class="price">Gratis en el piloto<small>precio por anunciar, con aviso previo</small></p>
+        <ul><li>Todo lo de Prueba</li><li>Inventario calculado con tus compras y ventas</li><li>Reporte mensual en Excel</li><li>Información ordenada para tu contador</li><li class="soon">Panel web y alertas de stock (próximamente)</li></ul>
+        <a class="btn btn-pri" href="#probar" data-track="cta_click">Quiero Conecta</a>
+      </div>
+      <div class="plan c-comprobantes rv">
+        <b style="font:800 26px var(--h)">Todo incluido</b>
+        <p class="who">Si todavía no tienes sistema de facturación.</p>
+        <p class="price">Próximamente<small>aún no disponible</small></p>
+        <ul><li class="soon">Comprobantes electrónicos incluidos</li><li class="soon">Sin contratar otro proveedor</li><li class="soon">Todo lo de Conecta</li></ul>
+        <a class="btn btn-line" href="#probar" data-track="waitlist_click">Avísame cuando esté listo</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
+<div class="wrap center" style="margin-top:-60px;padding-bottom:100px"><a class="link-arrow" href="precios.html">Compara los planes en detalle <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+<section class="story" id="historia">
+  <figure class="ph " style="margin:0"><div class="fb" aria-hidden="true"><div style="max-width:380px;color:#fff;font:800 clamp(26px,3vw,40px)/1.1 var(--h)">«Que la boleta salga en el momento, desde el mismo WhatsApp donde ya llegan los pagos.»</div></div><img src="foto-historia.jpg" alt="El puesto del Mercado Moshoqueque donde nació Merqa" loading="lazy" decoding="async" onerror="this.remove()"></figure>
+  <div class="txt rv">
+    <span class="kicker" style="color:#fff">Nuestra historia</span>
+    <h2>Nacimos en un mercado. Crecemos con quienes lo hacen posible.</h2>
+    <p>Merqa empezó en un puesto del Mercado Moshoqueque, en Chiclayo. Vimos a una comerciante terminar su día haciendo comprobantes a mano, uno por uno, con el cansancio encima.</p>
+    <p class="q">Si la tecnología puede ordenar a una gran empresa, también puede ordenar un puesto de mercado.</p>
+    <div class="row-ctas" style="margin-top:6px"><a class="btn btn-pri" href="nosotros.html">Conoce nuestra historia</a></div>
+  </div>
+</section>
 
-  <section class="final rombos" id="probar">
-    <div class="wrap">
-      <div>
-        <h2>Prueba Merqa gratis en tu negocio</h2>
-        <p class="lede">Déjanos tus datos y te escribimos por WhatsApp para activarlo contigo.</p>
-        <ol>
-          <li>Llenas este formulario en 30 segundos</li>
-          <li>Te escribimos en menos de 24 horas</li>
-          <li>Haces tu primera boleta con nuestra ayuda</li>
-        </ol>
-      </div>
-      <form class="signup" data-google novalidate>
+<section class="sec" id="academy" style="background:var(--cre-2)">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker c-reportes">Merqa Academy</span>
+      <h2>Aprende a ordenar y hacer crecer tu negocio.</h2>
+      <p class="lede">Guías gratuitas, cortas y en palabras simples. Para leer en el celular entre cliente y cliente.</p>
+    </div>
+    <div class="acad"><a class="art c-inventario rv" href="guia-inventario.html"><div class="cv"><span></span><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4z"/><path d="M3 7v10l9 4 9-4V7"/><path d="M12 11v10"/></svg></div><div class="bd"><small>Guía práctica</small><h3>Cómo organizar tu inventario sin volverte loco</h3><p>Un método simple para saber qué tienes, qué se vende y qué reponer.</p><span class="ft">Lectura de 8 min</span></div></a><a class="art c-catalogo rv" href="guia-ganancia.html"><div class="cv"><span></span><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4L13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><div class="bd"><small>Guía práctica</small><h3>Cómo calcular tu ganancia real</h3><p>Costo, precio y margen explicados con ejemplos del mercado.</p><span class="ft">Lectura de 6 min</span></div></a><a class="art c-ventas rv" href="guia-precios.html"><div class="cv"><span></span><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></div><div class="bd"><small>Guía práctica</small><h3>Cómo poner precios que te dejen ganar</h3><p>Tres formas de fijar tu precio y cuándo usar cada una.</p><span class="ft">Lectura de 7 min</span></div></a><a class="art c-tributario rv" href="guia-cierre-mes.html"><div class="cv"><span></span><svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h2M14 18h2"/></svg></div><div class="bd"><small>Guía práctica</small><h3>Cómo llegar preparado al cierre del mes</h3><p>Qué juntar, cómo ordenarlo y qué revisar con tu contador.</p><span class="ft">Lectura de 7 min</span></div></a></div>
+    <div class="row-ctas" style="justify-content:center"><a class="btn btn-line" href="academy.html">Ver Merqa Academy</a></div>
+  </div>
+</section>
+
+<section class="sec" style="background:#fff">
+  <div class="wrap">
+    <div class="rv">
+      <span class="kicker c-ventas">Historias reales</span>
+      <h2>Estamos construyendo Merqa con comerciantes reales.</h2>
+      <p class="lede">Todavía no publicamos testimonios: preferimos mostrarlos cuando haya resultados medidos y con permiso de cada negocio.</p>
+    </div>
+    <div class="pilot">
+      <div class="card dark rv"><b style="font:800 26px var(--h)">Piloto en el Mercado Moshoqueque</b><p style="margin-top:12px">Un puesto de abarrotes de Chiclayo usa Merqa para registrar ventas por WhatsApp, emitir boletas con su sistema de facturación y ordenar su inventario. Cada semana aprendemos algo que mejora el producto.</p></div>
+      <div class="card rv c-ventas"><b style="font:800 22px var(--h)">¿Quieres ser parte del piloto?</b><ul><li>Usas Merqa gratis</li><li>Te acompañamos personalmente</li><li>Tu opinión decide qué construimos después</li></ul><div class="row-ctas" style="margin-top:18px"><a class="btn btn-acc" href="#probar" data-track="cta_click">Quiero participar</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="preguntas">
+  <div class="wrap" style="max-width:900px">
+    <div class="rv center"><span class="kicker">Preguntas frecuentes</span><h2>Lo que más nos preguntan.</h2></div>
+    <div class="faq-cats" data-faq-cats="faq-home" style="justify-content:center"><button aria-pressed="true" data-cat="todas">Todas</button><button aria-pressed="false" data-cat="funcionamiento">Funcionamiento</button><button aria-pressed="false" data-cat="inventario">Inventario</button><button aria-pressed="false" data-cat="comprobantes">Comprobantes</button><button aria-pressed="false" data-cat="precios">Precios</button><button aria-pressed="false" data-cat="seguridad">Seguridad</button><button aria-pressed="false" data-cat="contabilidad">Contabilidad</button><button aria-pressed="false" data-cat="atencion">Atención</button></div>
+    <div id="faq-home"><details class="q" data-cat="funcionamiento"><summary>¿Tengo que descargar una aplicación?</summary><div class="a"><p>No. Merqa funciona desde tu WhatsApp de siempre. Escribes al número de Merqa como a cualquier contacto.</p></div></details><details class="q" data-cat="funcionamiento"><summary>¿Qué necesito para empezar?</summary><div class="a"><p>Un celular con WhatsApp, tu RUC y, si ya emites comprobantes, tu cuenta de Mifact. Si todavía no tienes sistema de facturación, te orientamos.</p></div></details><details class="q" data-cat="funcionamiento"><summary>¿Y si me equivoco al registrar una venta?</summary><div class="a"><p>Antes de emitir siempre ves un borrador y puedes corregirlo o cancelarlo. Si un comprobante ya salió con un error, te ayudamos a corregirlo como pide SUNAT.</p></div></details><details class="q" data-cat="inventario"><summary>¿Cómo sabe Merqa cuánto stock tengo?</summary><div class="a"><p>Partimos de tu stock inicial. Las facturas de compra suman y las ventas restan. Un conteo cada cierto tiempo deja el número exacto.</p></div></details><details class="q" data-cat="inventario"><summary>¿Puedo vender por kilo, saco o caja?</summary><div class="a"><p>Sí. Cada producto de tu catálogo tiene su unidad: kilo, saco, caja o unidad.</p></div></details><details class="q" data-cat="comprobantes"><summary>¿Merqa emite las boletas?</summary><div class="a"><p>Las emite tu sistema de facturación electrónica (hoy, Mifact), que es quien las informa a SUNAT. Merqa prepara la boleta con tus datos y la envía cuando tú confirmas.</p></div></details><details class="q" data-cat="comprobantes"><summary>¿Puedo emitir facturas?</summary><div class="a"><p>Todavía no. Hoy Merqa emite boletas. Las facturas están en camino.</p></div></details><details class="q" data-cat="precios"><summary>¿Cuánto cuesta?</summary><div class="a"><p>Durante el piloto, los primeros negocios lo usan gratis. Publicaremos los precios antes de cobrar cualquier cosa y nunca te cobraremos sin avisarte.</p></div></details><details class="q" data-cat="seguridad"><summary>¿Mis datos están seguros?</summary><div class="a"><p>Guardamos tu información cifrada y solo la usamos para tu negocio. Nunca te pedimos tu clave SOL ni datos de tarjeta.</p></div></details><details class="q" data-cat="contabilidad"><summary>¿Merqa reemplaza a mi contador?</summary><div class="a"><p>No. Merqa ordena tu información de ventas y compras para que tu contador trabaje más rápido. La declaración la sigue haciendo él.</p></div></details><details class="q" data-cat="atencion"><summary>¿Cómo pido ayuda?</summary><div class="a"><p>Escríbenos al correo merqa.pe@gmail.com o por el formulario. Te responde una persona del equipo en menos de 24 horas.</p></div></details></div>
+    <p class="center" style="margin-top:24px;color:var(--muted)">¿No encuentras tu respuesta? <a href="contacto.html">Escríbenos</a> o revisa el <a href="ayuda.html">centro de ayuda</a>.</p>
+  </div>
+</section>
+<section class="final sec" id="probar">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Tu negocio tiene futuro. Hagámoslo crecer.</h2>
+      <p class="lede">Cuéntanos de tu negocio. Te escribimos por WhatsApp y configuramos Merqa contigo, paso a paso.</p>
+      <ol><li>Dejas tus datos en 30 segundos</li><li>Te escribimos en menos de 24 horas</li><li>Configuramos todo contigo y empiezas a vender en orden</li></ol>
+    </div>
+    <form class="form" data-lead="home" novalidate>
         <h3>Quiero probar Merqa</h3>
-        <label>Nombre y negocio
-          <input type="text" name="entry.578275664" required autocomplete="name" placeholder="Ej: Sonia, abarrotes">
+        <label>Tu nombre y tu negocio
+          <input type="text" name="entry.578275664" required autocomplete="name" placeholder="Ej: Rosa, abarrotes en Moshoqueque">
         </label>
         <label>Celular con WhatsApp
           <input type="tel" name="entry.887364492" required inputmode="numeric" autocomplete="tel" placeholder="9XX XXX XXX">
@@ -405,57 +483,30 @@
           </div>
         </fieldset>
         <p class="err" role="alert" hidden></p>
-        <button class="btn teal" type="submit">Quiero probarlo gratis</button>
-        <p class="fine">No te pedimos claves, clave SOL ni datos de tarjeta. Al enviar aceptas nuestra <a href="privacidad.html">política de privacidad</a>.</p>
+        <button class="btn btn-dark" type="submit">Quiero probar Merqa</button>
+        <p class="fine">Sin tarjeta y sin compromiso. Nunca te pedimos tu clave SOL. Al enviar aceptas nuestra <a href="privacidad.html">política de privacidad</a>.</p>
       </form>
-    </div>
-  </section>
+  </div>
+</section>
 </main>
-<div class="band-thin" aria-hidden="true"></div>
-<footer>
-  <div class="wrap cols">
+<footer class="ftr">
+  <div class="ftr-band" aria-hidden="true"></div>
+  <div class="wrap top">
     <div>
-      <a class="logo" href="index.html" aria-label="Merqa, inicio"><span class="m"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0F2A30" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M3 9l2-5h14l2 5"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/><path d="M5 12v8h14v-8"/></svg></span>merqa</a>
-      <p class="about">Tecnología peruana para quien vende todos los días. Hecha en Chiclayo, probada en el mercado.</p>
-      <div class="social">
-          <a data-red="facebook" data-off aria-label="Merqa en Facebook" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg></a>
-          <a data-red="instagram" data-off aria-label="Merqa en Instagram" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg></a>
-          <a data-red="tiktok" data-off aria-label="Merqa en TikTok" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M16 3c.3 2.2 1.7 3.8 4 4v3.2c-1.5 0-2.9-.4-4-1.2v6.5A5.5 5.5 0 1 1 10.5 10v3.3a2.3 2.3 0 1 0 2.2 2.3V3z"/></svg></a>
-          <a data-red="whatsapp" data-off aria-label="Escríbenos por WhatsApp" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1-1.2 2 .9c-.2 1.2-1 1.8-2 1.8-3 0-6.5-3.5-6.5-6.5 0-1 .6-1.8 1.8-2l.9 2z" fill="#fff" stroke="none"/></svg></a>
-        </div>
+      <img class="lg" src="logo-oscuro.svg" alt="Merqa" width="148" height="43">
+      <p class="about">Herramientas para organizar ventas, inventario, catálogo, comprobantes y reportes de los negocios del Perú.</p>
+      <p class="slogan">Tecnología con alma de mercado.</p>
+      <div class="social"><a data-red="instagram" hidden aria-label="Merqa en Instagram" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8"/></svg></a><a data-red="facebook" hidden aria-label="Merqa en Facebook" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v8h4v-8h3l.5-4h-3.5V8.8c0-.5.3-.8.5-.8z"/></svg></a><a data-red="tiktok" hidden aria-label="Merqa en Tiktok" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3c.3 2.2 1.7 3.8 4 4v3.2c-1.5 0-2.9-.4-4-1.2v6.5A5.5 5.5 0 1 1 10.5 10v3.3a2.3 2.3 0 1 0 2.2 2.3V3z"/></svg></a><a data-red="linkedin" hidden aria-label="Merqa en Linkedin" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7h.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a><a data-red="youtube" hidden aria-label="Merqa en Youtube" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></a><a data-red="whatsapp" hidden aria-label="Merqa en Whatsapp" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/></svg></a></div>
     </div>
-    <div>
-      <h4>Servicios</h4>
-      <ul>
-        <li><a href="#servicios" data-tab="t-boletas">Boletas por WhatsApp</a></li>
-        <li><a href="#servicios" data-tab="t-inventario">Inventario</a></li>
-        <li><a href="#servicios" data-tab="t-catalogo">Catálogo</a></li>
-        <li><a href="#servicios" data-tab="t-reportes">Reportes e impuestos</a></li>
-        <li><a href="#planes">Planes</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Merqa</h4>
-      <ul>
-        <li><a href="nosotros.html">Sobre nosotros</a></li>
-        <li><a href="nosotros.html#nos-importa">Lo que nos importa</a></li>
-        <li><a href="contacto.html">Contacto</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4>Ayuda</h4>
-      <ul>
-        <li><a href="#preguntas">Preguntas frecuentes</a></li>
-        <li><a href="privacidad.html">Política de privacidad</a></li>
-        <li><a href="mailto:merqa.pe@gmail.com">merqa.pe@gmail.com</a></li>
-      </ul>
-    </div>
+    <div><h4>Productos</h4><ul><li><a href="producto-ventas.html">Gestión de ventas</a></li><li><a href="producto-inventario.html">Inventario</a></li><li><a href="producto-catalogo.html">Catálogo</a></li><li><a href="producto-comprobantes.html">Boletas y comprobantes</a></li><li><a href="producto-reportes.html">Reportes</a></li><li><a href="producto-tributario.html">Información tributaria</a></li></ul></div>
+    <div><h4>Soluciones</h4><ul><li><a href="solucion-mercados.html">Puestos de mercado</a></li><li><a href="solucion-bodegas.html">Bodegas</a></li><li><a href="solucion-minimarkets.html">Minimarkets</a></li><li><a href="solucion-mayoristas.html">Mayoristas</a></li><li><a href="solucion-distribuidores.html">Distribuidores</a></li><li><a href="solucion-contadores.html">Contadores</a></li></ul></div>
+    <div><h4>Empresa</h4><ul><li><a href="nosotros.html">Sobre nosotros</a></li><li><a href="nosotros.html#historia">Nuestra historia</a></li><li><a href="nosotros.html#impacto">Nuestro impacto</a></li><li><a href="nos-importa.html">Nos importa</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+    <div><h4>Recursos</h4><ul><li><a href="academy.html">Merqa Academy</a></li><li><a href="ayuda.html">Centro de ayuda</a></li><li><a href="ayuda.html#preguntas">Preguntas frecuentes</a></li><li><a href="herramientas.html">Herramientas gratuitas</a></li><li><a href="precios.html">Planes y precios</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="privacidad.html">Política de privacidad</a></li><li><a href="nos-importa.html#datos">Uso de tus datos</a></li><li><a href="nos-importa.html#limites">Límites del servicio</a></li></ul></div>
   </div>
-  <div class="legal wrap">
-    <span>© 2026 Merqa. Hecho en Chiclayo, Perú.</span>
-    <span>Nunca te pediremos tu clave SOL ni datos de tarjeta.</span>
-  </div>
+  <div class="wrap bottom"><span>© 2026 Merqa. Perú.</span><span><a href="mailto:merqa.pe@gmail.com">merqa.pe@gmail.com</a></span><span>Nunca te pediremos tu clave SOL ni los datos de tu tarjeta.</span></div>
 </footer>
-<script src="app.js"></script>
+<div class="consent" role="dialog" aria-label="Uso de cookies de medición"><p>Usamos cookies de medición para saber qué partes de la web sirven y mejorarla. No vendemos tus datos.</p><div><button class="btn btn-dark btn-s" data-consent="yes">Aceptar</button><button class="btn btn-line btn-s" data-consent="no">No, gracias</button></div></div>
+<script src="merqa.js" defer></script>
 </body>
 </html>
