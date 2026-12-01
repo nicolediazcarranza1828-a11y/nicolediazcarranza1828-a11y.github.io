@@ -1,0 +1,11 @@
+Fotos para la web de Merqa (formato .jpg, horizontales o cuadradas, menos de 500 KB cada una):
+
+hero.jpg        Comerciante en su puesto de mercado, sonriendo, con su celular (foto principal de arriba)
+mercado.jpg     Puesto de mercado con productos (pestaña "Puesto de mercado")
+bodega.jpg      Bodega de barrio con su mostrador (pestaña "Bodega")
+minimarket.jpg  Minimarket con estantes y refrigeradora (pestaña "Minimarket")
+mayorista.jpg   Almacén de distribuidor con sacos y cajas (pestaña "Distribuidor")
+equipo.jpg      Persona ayudando a una comerciante con su celular (sección "Tecnología nueva, trato de siempre")
+historia.jpg    El puesto de tu madrina en Moshoqueque, con su permiso (sección de la historia)
+
+Si falta una foto, la web muestra la ilustración de colores en su lugar.
