@@ -649,3 +649,76 @@ a.art:hover .cv.photo img{transform:scale(1.05)}
 @media (min-width:901px){.seg-panel{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.impact-bleed .wrap{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
 .impact-bleed .wrap{max-width:none;padding:0;gap:0;align-items:stretch}
 @media (max-width:900px){.impact-bleed .ph-float{top:auto;bottom:16px;right:12px;width:min(62%,250px)}.impact-bleed .ph-float .ui{font-size:12px}.impact-bleed .ph>img{object-position:30% 20%!important}}
+
+/* ===== v5: encuadre fotográfico por imagen y por tamaño ===== */
+.ph.has-photo{overflow:visible;background:none}
+.ph-media{position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:#E9E1D0}
+.ph-media>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pd,50% 50%)}
+.seg-panel .ph-media>img{animation:imgIn .7s ease both}
+.ph-float{width:min(44%,256px);z-index:6}
+.ph-float .ui{font-size:12.5px}
+.ph-float .ui-r{padding:6px 0}
+/* tarjetas en la esquina libre de cada foto, sobresaliendo del borde */
+.card-bl .ph-float{left:-22px;right:auto;top:auto;bottom:28px}
+.card-br .ph-float{right:-22px;left:auto;top:auto;bottom:28px}
+.card-tr .ph-float{right:-22px;left:auto;top:28px;bottom:auto}
+/* portada: foto completa en tablet y celular */
+@media (max-width:1060px){
+  .ph-media>img{object-position:var(--pt,50% 50%)}
+  .stage{height:auto}
+  .stage .ph{position:relative;inset:auto;border-radius:32px}
+  .stage .ph-media{position:relative;inset:auto;aspect-ratio:var(--ar)}
+  .o-sale{left:16px;top:16px;width:300px}
+  .o-stock{left:16px;bottom:24px;width:210px}
+  .o-chart{display:none}
+}
+/* tablet y celular: la foto se ve entera; la tarjeta baja al borde inferior */
+@media (max-width:900px){
+  .ph.has-photo{min-height:0!important;height:auto}
+  .ph-media{position:relative;inset:auto;aspect-ratio:var(--ar)}
+  .impact-bleed .ph,.story .ph{border-radius:0}
+  .ph-float{position:relative;inset:auto!important;width:auto!important;max-width:340px;margin:-34px 16px 0 auto;translate:none!important}
+  .card-bl .ph-float{margin:-34px auto 0 16px}
+  .ph-grad{top:0;bottom:auto;height:40%;background:linear-gradient(rgba(12,50,57,.5),transparent)}
+  .ph-cap{top:14px;bottom:auto}
+  .pcomp{height:auto;overflow:visible;display:flex;flex-direction:column}
+  .pcomp>img{position:relative;inset:auto;aspect-ratio:4/3;height:auto;border-radius:16px}
+  .pcomp-ui{position:relative;left:auto;right:auto;bottom:auto;margin:-28px 12px 0}
+}
+@media (max-width:640px){
+  .ph-media>img{object-position:var(--pm,50% 50%)}
+  .stage{margin:0}
+  .o-sale{position:relative;left:auto;top:auto;bottom:auto;right:auto;width:auto;margin:-30px 14px 0}
+  .o-stock{display:none}
+}
+/* ecosistema: foto con la tarjeta sin tapar rostro ni celular */
+.pcomp{height:auto;aspect-ratio:4/3}
+.pcomp>img{object-position:60% 25%}
+.pcomp-ui{left:12px;right:auto;bottom:12px;width:58%}
+@media (max-width:900px){.pcomp{aspect-ratio:auto}.pcomp-ui{width:auto}}
+/* Academy: portadas 4:3 sin recorte */
+.art .cv.photo{height:auto;aspect-ratio:4/3}
+/* v5b: impacto sin zoom excesivo; leyenda arriba para no chocar con la tarjeta */
+@media (min-width:901px){
+  .impact-bleed .wrap{align-items:center}
+  .impact-bleed .ph{min-height:0;aspect-ratio:1.18;border-radius:0 32px 32px 0;margin:48px 0}
+  .ph-cap{top:16px;bottom:auto}
+  .ph-grad{top:0;bottom:auto;height:30%;background:linear-gradient(rgba(12,50,57,.45),transparent)}
+}
+@media (min-width:901px){.impact-bleed .card-tr .ph-float{right:-56px;top:-20px;width:230px}}
+@media (min-width:901px){.card-bb .ph-float{left:28px;right:auto;top:auto;bottom:-40px}.seg-panel:has(.card-bb){margin-bottom:40px}}
+@media (max-width:900px){.card-bb .ph-float{margin:-34px 16px 0 auto}}
+@media (min-width:901px){
+  .card-bb .ph-float{left:-28px}
+  .p-hero .ph:not(.card-tr) .ph-float{left:-28px!important;right:auto!important;top:auto!important;bottom:-44px!important}
+  .p-hero .ph.card-tr .ph-float{right:-28px;top:28px}
+  .p-hero{padding-bottom:120px}
+}
+@media (max-width:400px){
+  .btn{white-space:normal;text-align:center;line-height:1.2;padding:12px 20px;height:auto;min-height:48px}
+  .form{padding:22px 18px}
+  .form input[type=text],.form input[type=tel]{width:100%;min-width:0}
+  .opts{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .form .opts label{font-size:14px;gap:5px}
+  .final .wrap{padding:0 16px}
+}
