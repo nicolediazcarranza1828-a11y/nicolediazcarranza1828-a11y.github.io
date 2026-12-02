@@ -2,18 +2,29 @@
 
 Sitio estático para GitHub Pages: no hay que instalar nada.
 
-Todo está en una sola carpeta, sin subcarpetas, porque GitHub aplana las carpetas cuando se sube arrastrando.
 
-## 1. Publicar en GitHub
 
-1. Descomprime `merqa-web-v2.zip`.
-2. En GitHub, abre el repo `nicolediazcarranza1828-a11y.github.io` y entra a **Add file → Upload files**.
-3. Arrastra **todos** los archivos de la carpeta y luego haz clic en **Commit changes**.
-4. No borres `CNAME`: es el que conecta `merqa.pe`.
-5. Opcional: borra los archivos viejos que ya no se usan:
-   - `styles.css`, `app.js`, `LEEME.txt`, `merqa-web.zip`.
-   - `mercado.svg`, `bodega.svg`, `minimarket.svg`, `mayorista.svg`.
-6. Espera 1–2 minutos y abre `merqa.pe` con **Cmd + Shift + R**.
+## 1. Publicar en GitHub (usa **Chrome**, no Safari)
+
+Estructura:
+```
+/                     páginas .html, merqa.css, merqa.js, logos, sitemap, CNAME
+/assets/images/       las 20 fotos (WebP) y luego foto-moshoqueque.jpg
+```
+1. Descomprime `merqa-web-final.zip`.
+2. En GitHub entra a **Add file → Upload files**.
+3. Abre la carpeta `subir-a-github`, selecciona todo (**Cmd + A**), arrastra y haz **Commit changes**.
+4. **Comprueba la carpeta:** en el repo debe aparecer `assets` → `images` con **20 archivos**. Si las fotos quedaron sueltas en la raíz, Safari aplanó la carpeta. Bórralas y repite el paso 3 con Chrome.
+5. Espera 1–2 minutos y abre `https://merqa.pe/assets/images/foto-hero.webp`. Si se ve la foto, las rutas están bien.
+6. Abre merqa.pe con **Cmd + Shift + R**.
+7. No borres `CNAME` ni `privacidad.html`.
+
+### Archivos viejos (ninguna página nueva los usa; lo verifiqué)
+Después de comprobar merqa.pe, puedes borrar estos archivos viejos:
+- `styles.css`, `app.js`
+- `bodega.svg`, `mercado.svg`, `minimarket.svg`, `mayorista.svg`
+- `LEEME.txt`, `merqa-web.zip`
+- `LEEME.md`: hoy está publicado y cualquiera puede leerlo en merqa.pe/LEEME.md.
 
 ## 2. Configuración (solo un bloque en `merqa.js`)
 
@@ -29,31 +40,17 @@ Abre `merqa.js` y edita el bloque `CONFIG` que está al inicio.
 
 ## 3. Fotos
 
-Cada espacio de foto ya está en el diseño. Mientras no haya foto, se ve una pantalla del producto, así que la web nunca se ve incompleta.
+Todas las fotos van en `assets/images/`. Están en formato WebP: la versión grande y una `-760` para el celular. Son imágenes **generadas con IA e ilustrativas**, y el pie de la web lo dice.
 
-Para poner una foto:
-- Usa **JPG horizontal**, de unos 1600 px de ancho y menos de 300 KB (puedes comprimirla en squoosh.app).
-- Súbela con estos nombres exactos:
+| Archivo | Dónde aparece |
+|---|---|
+| `foto-hero` | Portada |
+| `foto-mercados`, `foto-bodegas`, `foto-minimarkets`, `foto-mayoristas`, `foto-distribuidores`, `foto-contadores` | ¿Qué negocio tienes? y la página de cada solución |
+| `foto-impacto` | El futuro del comercio (inicio y Nosotros) |
+| `foto-academy-*` | Portadas de las guías |
+| **`foto-moshoqueque.jpg`** | **Falta.** Nuestra historia (mitad izquierda) y la portada de Nosotros. Debe ser una foto **real** del Mercado Moshoqueque. Mientras no exista, esas secciones se ven solo con texto, sin espacios vacíos. |
 
-| Archivo | Escena | Dónde aparece |
-|---|---|---|
-| `foto-hero.jpg` | Comerciante peruana atendiendo su puesto de arroz y menestras, celular en mano, sonriendo | Inicio, arriba |
-| `foto-mercados.jpg` | Puesto de mercado con sacos, balanza y productos | Inicio y página de Mercados |
-| `foto-bodegas.jpg` | Dueño de bodega usando su celular en el mostrador | Inicio y página de Bodegas |
-| `foto-minimarkets.jpg` | Administradora de minimarket ordenando estantes | Inicio y página de Minimarkets |
-| `foto-mayoristas.jpg` | Comerciante revisando sacos de mercadería | Inicio y página de Mayoristas |
-| `foto-distribuidores.jpg` | Distribuidor revisando cajas en su almacén | Inicio y página de Distribuidores |
-| `foto-contadores.jpg` | Contador revisando un reporte en su laptop | Inicio y página de Contadores |
-| `foto-familia.jpg` | Familia trabajando junta en su negocio | Impacto (inicio y nosotros) |
-| `foto-historia.jpg` | El puesto de tu madrina en Moshoqueque, con su permiso | Historia (inicio y nosotros) |
-
-**Texto base para generarlas con IA.** Cambia la escena en cada caso:
-
-> Fotografía editorial realista, luz natural cálida de mañana, Mercado Moshoqueque en Chiclayo, Perú. [ESCENA]. Persona peruana real y natural, sin pose artificial, ropa de trabajo cotidiana. Colores cálidos, composición horizontal 16:9 con espacio libre a la derecha. Sin texto, sin logos, sin marcas visibles. Estilo campaña publicitaria contemporánea.
-
-**Reglas para las fotos:**
-- Las imágenes hechas con IA son **ilustrativas**. Nunca las presentes como clientes reales.
-- Lo ideal es una sesión real en Moshoqueque, con permiso de cada persona y sin caras de clientes.
+Para cambiar una foto, entra a `assets/images/` en GitHub y sube otra con el mismo nombre.
 
 ## 4. SEO
 
@@ -115,7 +112,7 @@ Los estados que muestra la web son "Disponible", "En piloto" y "Próximamente". 
 
 ## 7. Pendientes
 
-- Fotos reales (sección 3).
+- Foto real del Mercado Moshoqueque para la historia (sección 3).
 - Enlaces de redes sociales cuando existan las cuentas.
 - ID de Google Analytics 4, si quieres medir.
 - **Política de privacidad:**

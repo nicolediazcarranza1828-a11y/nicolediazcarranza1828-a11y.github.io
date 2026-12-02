@@ -126,6 +126,23 @@
     o.observe(el);
   }
 
+  /* ===================== PROFUNDIDAD SUTIL ===================== */
+  var depthEls = $$("[data-depth], .stage .orbit");
+  if (depthEls.length && !reduce && window.matchMedia("(min-width: 900px)").matches) {
+    var ticking = false;
+    window.addEventListener("scroll", function () {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(function () {
+        depthEls.forEach(function (el, i) {
+          var r = el.getBoundingClientRect(); if (r.bottom < 0 || r.top > innerHeight) return;
+          var d = parseFloat(el.getAttribute("data-depth")) || (i % 2 ? .05 : -.04);
+          el.style.translate = "0 " + ((r.top + r.height / 2 - innerHeight / 2) * d).toFixed(1) + "px";
+        });
+        ticking = false;
+      });
+    }, { passive: true });
+  }
+
   /* ===================== PESTAÑAS (accesibles) ===================== */
   $$("[role=tablist]").forEach(function (list) {
     var tabs = $$("[role=tab]", list);
