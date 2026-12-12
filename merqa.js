@@ -12,7 +12,7 @@
       nombre: "entry.578275664", celular: "entry.887364492", boletas: "entry.1605190802"
     },
     // Redes: pega el enlace real de cada perfil. Las vacías no se muestran.
-    redes: { instagram: "", facebook: "", tiktok: "", linkedin: "", youtube: "", whatsapp: "" },
+    redes: { instagram: "https://www.instagram.com/merqa.pe/", facebook: "https://www.facebook.com/profile.php?id=61597232501883", tiktok: "https://www.tiktok.com/@merqa.pe", linkedin: "https://www.linkedin.com/company/merqa-pe/", youtube: "", whatsapp: "" },
     // Medición: pega tu ID de Google Analytics 4 (ej. "G-XXXXXXX"). Vacío = no se mide nada.
     ga4: "",
     // Pruebas A/B: variantes de textos. La primera es la de control.
