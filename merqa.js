@@ -17,7 +17,7 @@
     ga4: "",
     // Pruebas A/B: variantes de textos. La primera es la de control.
     ab: {
-      "hero-title": ["Todo tu negocio. Más simple. Más conectado.", "Tú haces crecer tu negocio. Merqa lo organiza."],
+      "hero-title": ["Todo tu negocio. Más simple. Más conectado."],
       "cta-main": ["Empieza gratis", "Prueba Merqa gratis"]
     }
   };
@@ -194,7 +194,8 @@
     var orbs = $$(".orbit[data-step]", stage).sort(function (a, b) { return +a.getAttribute("data-step") - +b.getAttribute("data-step"); });
     var stockEl = $("[data-stock]", stage), xls = $("[data-xls] tbody", stage), barsH = $$("[data-hbars] i", stage), totEl = $("[data-xtot]", stage);
     var stock = 48, tot = 1685, rowsN = 0;
-    var ventas = [["Ají causa 10 kg", 65], ["Comino 2 kg", 24], ["Mayonesa x1 caja", 148], ["Café x2", 32], ["Ajo pelado 5 kg", 45]];
+    var ventas = [["Funda para celular x2", 50, "Yape"], ["Polo básico", 29, "Efectivo"], ["Perfume 100 ml", 89, "Tarjeta"], ["Arroz extra 5 kg", 22, "Plin"], ["Cargador 20W", 45, "Efectivo"]];
+    var saleT = $("[data-sale-t]", stage), saleS = $("[data-sale-s]", stage);
     function cycle() {
       if (document.hidden) return;
       var v = ventas[rowsN % ventas.length]; rowsN++;
@@ -203,7 +204,8 @@
           o.classList.add("pulse");
           setTimeout(function () { o.classList.remove("pulse"); }, 700);
           var k = o.getAttribute("data-k");
-          if (k === "stock" && stockEl && v[0].indexOf("Ají") === 0) { stock = stock > 12 ? stock - 10 : 48; stockEl.textContent = stock + " kg"; }
+          if (k === "sale" && saleT) { saleT.textContent = "Venta registrada · S/ " + v[1].toFixed(2); if (saleS) saleS.textContent = v[2] + " · " + v[0]; }
+          if (k === "stock" && stockEl) { stockEl.textContent = "actualizado ahora"; }
           if (k === "xls" && xls) {
             var tr = document.createElement("tr"); tr.className = "new";
             tr.innerHTML = "<td>" + v[0] + "</td><td class=n>" + v[1].toFixed(2) + "</td>";
@@ -235,14 +237,21 @@
   /* ===================== DEMO INTERACTIVA ===================== */
   var demo = $("[data-demo-app]");
   if (demo) {
-    var P = {
-      aji: { n: "Ají causa", u: "kg", p: 6.5, s: 48, t: "ex", c: 4.2 },
-      ajo: { n: "Ajo pelado", u: "kg", p: 9, s: 16, t: "ex", c: 6.1 },
-      com: { n: "Comino molido", u: "kg", p: 12, s: 30, t: "gr", c: 8.0 },
-      may: { n: "Mayonesa x12", u: "caja", p: 148, s: 16, t: "gr", c: 118 },
-      sil: { n: "Sillao x12", u: "caja", p: 96, s: 5, t: "gr", c: 74 },
-      caf: { n: "Café Altomayo", u: "und", p: 16, s: 44, t: "gr", c: 11.5 }
+    var SECT = {
+      tec: { fun: { n: "Funda para celular", u: "und", p: 25, s: 40, t: "gr", c: 11 }, car: { n: "Cargador 20W", u: "und", p: 45, s: 18, t: "gr", c: 24 }, aud: { n: "Audífonos inalámbricos", u: "und", p: 79, s: 12, t: "gr", c: 45 }, usb: { n: "Cable USB-C 1 m", u: "und", p: 15, s: 60, t: "gr", c: 6 }, pro: { n: "Protector de pantalla", u: "und", p: 12, s: 7, t: "gr", c: 3 } },
+      moda: { pol: { n: "Polo básico", u: "und", p: 29, s: 36, t: "gr", c: 14 }, jea: { n: "Pantalón jean", u: "und", p: 79, s: 20, t: "gr", c: 42 }, blu: { n: "Blusa", u: "und", p: 45, s: 15, t: "gr", c: 22 }, zap: { n: "Zapatillas", u: "par", p: 119, s: 6, t: "gr", c: 70 } },
+      ferre: { tal: { n: "Taladro percutor", u: "und", p: 189, s: 5, t: "gr", c: 130 }, tor: { n: "Tornillos x100", u: "caja", p: 12, s: 3, t: "gr", c: 6 }, pin: { n: "Pintura látex", u: "galón", p: 45, s: 22, t: "gr", c: 30 }, mar: { n: "Martillo", u: "und", p: 28, s: 14, t: "gr", c: 15 } },
+      belleza: { per: { n: "Perfume 100 ml", u: "und", p: 89, s: 10, t: "gr", c: 50 }, sha: { n: "Shampoo 400 ml", u: "und", p: 19, s: 30, t: "gr", c: 10 }, lab: { n: "Labial", u: "und", p: 25, s: 7, t: "gr", c: 11 }, cre: { n: "Crema hidratante", u: "und", p: 35, s: 16, t: "gr", c: 18 } },
+      mercado: { pap: { n: "Papa amarilla", u: "kg", p: 4.5, s: 120, t: "ex", c: 3.2 }, len: { n: "Lenteja", u: "kg", p: 8, s: 45, t: "ex", c: 6 }, azu: { n: "Azúcar rubia", u: "kg", p: 4.2, s: 60, t: "gr", c: 3.4 }, ace: { n: "Aceite vegetal 1 L", u: "und", p: 9.5, s: 24, t: "gr", c: 7.6 }, ceb: { n: "Cebolla roja", u: "kg", p: 3.5, s: 6, t: "ex", c: 2.4 } }
     };
+    var P = {};
+    function useSector(k) {
+      P = JSON.parse(JSON.stringify(SECT[k] || SECT.tec));
+      log = []; days = [420, 515, 480, 610, 560, 720, 0];
+      var sel = $("select[name=prod]", demo);
+      if (sel) sel.innerHTML = Object.keys(P).map(function (id) { return '<option value="' + id + '">' + P[id].n + ' · ' + money(P[id].p) + ' ' + P[id].u + '</option>'; }).join("");
+      var msg = $("[data-d=msg]", demo); if (msg) msg.textContent = "";
+    }
     var log = [], days = [420, 515, 480, 610, 560, 720, 0];
     function totals() {
       var t = 0, g = 0, e = 0;
@@ -275,6 +284,8 @@
         rb.innerHTML = keys.length ? keys.map(function (k) { return '<tr><td>' + P[k].n + '</td><td>' + (P[k].t === "gr" ? "Gravado" : "Exonerado") + '</td><td class="n">' + byK[k].toFixed(2) + '</td></tr>'; }).join("") +
           '<tr class="tot"><td>Total</td><td></td><td class="n">' + T.t.toFixed(2) + '</td></tr>' : '<tr><td colspan="3">Registra una venta para ver el reporte.</td></tr>';
       }
+      var cg = $("[data-d=cat]", demo);
+      if (cg) cg.innerHTML = Object.keys(P).map(function (id) { var x = P[id]; return '<div class="prod"><span class="pic">' + x.n.slice(0, 2).toUpperCase() + '</span><b>' + x.n + '</b><small>por ' + x.u + '</small><span class="p">' + money(x.p) + '</span></div>'; }).join("");
       days[6] = T.t;
       drawChart(T.t > 0);
     }
@@ -305,6 +316,16 @@
         track("demo_interaction", { demo: "registrar_venta", producto: k });
       });
     }
+    var pick = $("[data-sector-pick]");
+    var first = pick && $("button[aria-pressed=true]", pick);
+    useSector(first ? first.getAttribute("data-sector") : "mercado");
+    if (pick) $$("button", pick).forEach(function (b) {
+      b.addEventListener("click", function () {
+        $$("button", pick).forEach(function (o) { o.setAttribute("aria-pressed", o === b ? "true" : "false"); });
+        useSector(b.getAttribute("data-sector")); render();
+        track("demo_interaction", { demo: "sector", sector: b.getAttribute("data-sector") });
+      });
+    });
     render();
   }
 
@@ -374,5 +395,36 @@
         err.textContent = "No se pudo enviar. Revisa tu conexión e inténtalo otra vez."; err.hidden = false;
       });
     });
+  });
+
+  /* ===================== TIPOS DE NEGOCIO: carrusel ===================== */
+  var bzRow = $(".bz-row");
+  $$("[data-bz]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (!bzRow) return;
+      bzRow.scrollBy({ left: +b.getAttribute("data-bz") * bzRow.clientWidth * 0.85, behavior: reduce ? "auto" : "smooth" });
+    });
+  });
+
+  /* ===================== PIE: categorías desplegables en celular ===================== */
+  var phone = window.matchMedia("(max-width: 640px)");
+  $$(".ftr h4").forEach(function (h, i) {
+    var list = h.nextElementSibling;
+    if (!list) return;
+    var id = "ftr-col-" + i;
+    list.id = id;
+    var btn = document.createElement("button");
+    btn.type = "button"; btn.className = "ftr-t"; btn.setAttribute("aria-controls", id);
+    btn.textContent = h.textContent;
+    function apply() {
+      var open = btn.getAttribute("aria-expanded") === "true";
+      if (phone.matches) { list.hidden = !open; btn.hidden = false; h.hidden = true; }
+      else { list.hidden = false; btn.hidden = true; h.hidden = false; }
+    }
+    btn.setAttribute("aria-expanded", "false");
+    btn.addEventListener("click", function () { btn.setAttribute("aria-expanded", btn.getAttribute("aria-expanded") === "true" ? "false" : "true"); apply(); });
+    h.parentNode.insertBefore(btn, h);
+    apply();
+    if (phone.addEventListener) phone.addEventListener("change", apply);
   });
 })();
